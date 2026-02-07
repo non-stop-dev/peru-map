@@ -1,0 +1,284 @@
+{
+  "metadata": {
+    "source": "github.com/jmcastagnetto/ubigeo-peru-aumentado",
+    "fetchedAt": "2026-01-16T22:42:15.695Z",
+    "count": 25
+  },
+  "data": [
+    {
+      "ubigeo": "010000",
+      "name": "AMAZONAS",
+      "department": "AMAZONAS",
+      "surfaceKm2": 39249.13,
+      "populationDensity2020": 12.0510441887502,
+      "idh2019": 0.41773584000102,
+      "povertyPercent": 32.95,
+      "latitude": -6.22944444444445,
+      "longitude": -77.8727777777777
+    },
+    {
+      "ubigeo": "020000",
+      "name": "ANCASH",
+      "department": "ANCASH",
+      "surfaceKm2": 35881.3,
+      "populationDensity2020": 34.7325487092162,
+      "idh2019": 0.515933850177431,
+      "povertyPercent": 32.95,
+      "latitude": -9.52972222222222,
+      "longitude": -77.5291666666667
+    },
+    {
+      "ubigeo": "030000",
+      "name": "APURIMAC",
+      "department": "APURIMAC",
+      "surfaceKm2": 20895.77,
+      "populationDensity2020": 22.0291475260304,
+      "idh2019": 0.410925842252991,
+      "povertyPercent": 32.95,
+      "latitude": -13.6288888888889,
+      "longitude": -72.8861111111111
+    },
+    {
+      "ubigeo": "040000",
+      "name": "AREQUIPA",
+      "department": "AREQUIPA",
+      "surfaceKm2": 63343.95,
+      "populationDensity2020": 24.5681868592028,
+      "idh2019": 0.642545320366089,
+      "povertyPercent": 17.3,
+      "latitude": -16.3933333333333,
+      "longitude": -71.5288888888889
+    },
+    {
+      "ubigeo": "050000",
+      "name": "AYACUCHO",
+      "department": "AYACUCHO",
+      "surfaceKm2": 43803.26,
+      "populationDensity2020": 15.7534621852346,
+      "idh2019": 0.432741194808449,
+      "povertyPercent": 43.65,
+      "latitude": -13.1602777777778,
+      "longitude": -74.2252777777778
+    },
+    {
+      "ubigeo": "060000",
+      "name": "CAJAMARCA",
+      "department": "CAJAMARCA",
+      "surfaceKm2": 33304.32,
+      "populationDensity2020": 48.1475376167416,
+      "idh2019": 0.425118177467261,
+      "povertyPercent": 43.65,
+      "latitude": -7.15472222222222,
+      "longitude": -78.5108333333333
+    },
+    {
+      "ubigeo": "070000",
+      "name": "CALLAO",
+      "department": "CALLAO",
+      "surfaceKm2": 145.91,
+      "populationDensity2020": 7867.5279281749,
+      "idh2019": 0.640163109859599,
+      "povertyPercent": 32.95,
+      "latitude": -12.0630555555556,
+      "longitude": -77.1469444444445
+    },
+    {
+      "ubigeo": "080000",
+      "name": "CUSCO",
+      "department": "CUSCO",
+      "surfaceKm2": 71986.5,
+      "populationDensity2020": 20.2949580824182,
+      "idh2019": 0.512071661355618,
+      "povertyPercent": 32.95,
+      "latitude": -13.5191666666667,
+      "longitude": -71.9766666666667
+    },
+    {
+      "ubigeo": "090000",
+      "name": "HUANCAVELICA",
+      "department": "HUANCAVELICA",
+      "surfaceKm2": 22125.2,
+      "populationDensity2020": 19.6677092184477,
+      "idh2019": 0.383825337568503,
+      "povertyPercent": 43.65,
+      "latitude": -12.7869444444444,
+      "longitude": -74.9713888888889
+    },
+    {
+      "ubigeo": "100000",
+      "name": "HUANUCO",
+      "department": "HUANUCO",
+      "surfaceKm2": 37263.44,
+      "populationDensity2020": 23.235106581679,
+      "idh2019": 0.45365158611267,
+      "povertyPercent": 43.65,
+      "latitude": -9.93,
+      "longitude": -76.2397222222222
+    },
+    {
+      "ubigeo": "110000",
+      "name": "ICA",
+      "department": "ICA",
+      "surfaceKm2": 21305.51,
+      "populationDensity2020": 44.0383262357953,
+      "idh2019": 0.599986345114448,
+      "povertyPercent": 8.95,
+      "latitude": -14.0636111111111,
+      "longitude": -75.7291666666667
+    },
+    {
+      "ubigeo": "120000",
+      "name": "JUNIN",
+      "department": "JUNIN",
+      "surfaceKm2": 44328.8,
+      "populationDensity2020": 31.7676544368447,
+      "idh2019": 0.510749409804805,
+      "povertyPercent": 32.95,
+      "latitude": -12.0708333333333,
+      "longitude": -75.2088888888889
+    },
+    {
+      "ubigeo": "130000",
+      "name": "LA LIBERTAD",
+      "department": "LA LIBERTAD",
+      "surfaceKm2": 25495.42,
+      "populationDensity2020": 80.587768312897,
+      "idh2019": 0.548224440009111,
+      "povertyPercent": 32.95,
+      "latitude": -8.1,
+      "longitude": -79.0305555555556
+    },
+    {
+      "ubigeo": "140000",
+      "name": "LAMBAYEQUE",
+      "department": "LAMBAYEQUE",
+      "surfaceKm2": 14461.52,
+      "populationDensity2020": 96.3348251082874,
+      "idh2019": 0.534251994634913,
+      "povertyPercent": 17.3,
+      "latitude": -6.76694444444444,
+      "longitude": -79.8505555555555
+    },
+    {
+      "ubigeo": "150000",
+      "name": "LIMA",
+      "department": "LIMA",
+      "surfaceKm2": 34823.52,
+      "populationDensity2020": 323.375322196033,
+      "idh2019": 0.707336107289595,
+      "povertyPercent": 26.25,
+      "latitude": -12.0452777777778,
+      "longitude": -77.0308333333333
+    },
+    {
+      "ubigeo": "160000",
+      "name": "LORETO",
+      "department": "LORETO",
+      "surfaceKm2": 368799.48,
+      "populationDensity2020": 3.1311486664786,
+      "idh2019": 0.483376950316121,
+      "povertyPercent": 32.95,
+      "latitude": -3.74805555555556,
+      "longitude": -73.2441666666667
+    },
+    {
+      "ubigeo": "170000",
+      "name": "MADRE DE DIOS",
+      "department": "MADRE DE DIOS",
+      "surfaceKm2": 85300.54,
+      "populationDensity2020": 2.08171015095567,
+      "idh2019": 0.613593303241319,
+      "povertyPercent": 8.95,
+      "latitude": -12.5936111111111,
+      "longitude": -69.1766666666667
+    },
+    {
+      "ubigeo": "180000",
+      "name": "MOQUEGUA",
+      "department": "MOQUEGUA",
+      "surfaceKm2": 15733.88,
+      "populationDensity2020": 12.5602839223383,
+      "idh2019": 0.658913371417049,
+      "povertyPercent": 17.3,
+      "latitude": -17.1941666666667,
+      "longitude": -70.9333333333333
+    },
+    {
+      "ubigeo": "190000",
+      "name": "PASCO",
+      "department": "PASCO",
+      "surfaceKm2": 25025.84,
+      "populationDensity2020": 11.7630417200781,
+      "idh2019": 0.478467834243813,
+      "povertyPercent": 43.65,
+      "latitude": -10.6825,
+      "longitude": -76.2569444444444
+    },
+    {
+      "ubigeo": "200000",
+      "name": "PIURA",
+      "department": "PIURA",
+      "surfaceKm2": 35656.18,
+      "populationDensity2020": 58.0389149931372,
+      "idh2019": 0.513005534963378,
+      "povertyPercent": 32.95,
+      "latitude": -5.1525,
+      "longitude": -80.6577777777778
+    },
+    {
+      "ubigeo": "210000",
+      "name": "PUNO",
+      "department": "PUNO",
+      "surfaceKm2": 66993.52,
+      "populationDensity2020": 19.095727467373,
+      "idh2019": 0.465586459636037,
+      "povertyPercent": 43.65,
+      "latitude": -15.8402777777778,
+      "longitude": -70.0280555555555
+    },
+    {
+      "ubigeo": "220000",
+      "name": "SAN MARTIN",
+      "department": "SAN MARTIN",
+      "surfaceKm2": 51305.78,
+      "populationDensity2020": 18.8172170854824,
+      "idh2019": 0.483200263495498,
+      "povertyPercent": 26.25,
+      "latitude": -6.03472222222222,
+      "longitude": -76.9741666666667
+    },
+    {
+      "ubigeo": "230000",
+      "name": "TACNA",
+      "department": "TACNA",
+      "surfaceKm2": 16075.73,
+      "populationDensity2020": 23.6007944895815,
+      "idh2019": 0.590028467921762,
+      "povertyPercent": 26.25,
+      "latitude": -18.0019444444444,
+      "longitude": -70.2519444444444
+    },
+    {
+      "ubigeo": "240000",
+      "name": "TUMBES",
+      "department": "TUMBES",
+      "surfaceKm2": 4668.5,
+      "populationDensity2020": 53.142765342187,
+      "idh2019": 0.555171957916394,
+      "povertyPercent": 32.95,
+      "latitude": -3.57111111111111,
+      "longitude": -80.4591666666667
+    },
+    {
+      "ubigeo": "250000",
+      "name": "UCAYALI",
+      "department": "UCAYALI",
+      "surfaceKm2": 102199.28,
+      "populationDensity2020": 6.19242131647111,
+      "idh2019": 0.483524010358863,
+      "povertyPercent": 26.25,
+      "latitude": -8.36805555555556,
+      "longitude": -74.5433333333333
+    }
+  ]
+}

@@ -1,0 +1,1774 @@
+{
+  "metadata": {
+    "generatedAt": "2026-01-17T06:26:12.845Z",
+    "level": "PROV",
+    "totalTerritories": 196,
+    "totalMSMEs": 1377931
+  },
+  "data": [
+    {
+      "id": "1944670",
+      "ubigeo": "1501",
+      "name": "Lima",
+      "msmeCount": 468456,
+      "surfaceKm2": 2712.2734502784847,
+      "densityKm2": 172.71709825272262,
+      "parent": "Lima"
+    },
+    {
+      "id": "1887794",
+      "ubigeo": "0401",
+      "name": "Arequipa",
+      "msmeCount": 66645,
+      "surfaceKm2": 9692.368862564897,
+      "densityKm2": 6.876028032466326,
+      "parent": "Arequipa"
+    },
+    {
+      "id": "1967977",
+      "ubigeo": "1301",
+      "name": "Trujillo",
+      "msmeCount": 55830,
+      "surfaceKm2": 1789.193445730932,
+      "densityKm2": 31.204004314464722,
+      "parent": "La Libertad"
+    },
+    {
+      "id": "17303867",
+      "ubigeo": "0701",
+      "name": "Callao",
+      "msmeCount": 40087,
+      "surfaceKm2": 161.87820855323923,
+      "densityKm2": 247.63679038871996,
+      "parent": "Callao"
+    },
+    {
+      "id": "1969723",
+      "ubigeo": "1401",
+      "name": "Chiclayo",
+      "msmeCount": 39185,
+      "surfaceKm2": 3343.3300090517823,
+      "densityKm2": 11.720350636613777,
+      "parent": "Lambayeque"
+    },
+    {
+      "id": "1948262",
+      "ubigeo": "1201",
+      "name": "Huancayo",
+      "msmeCount": 36992,
+      "surfaceKm2": 3752.758857690718,
+      "densityKm2": 9.857281376923655,
+      "parent": "Junín"
+    },
+    {
+      "id": "1923702",
+      "ubigeo": "0801",
+      "name": "Cusco",
+      "msmeCount": 29753,
+      "surfaceKm2": 531.2480604747868,
+      "densityKm2": 56.00585152896212,
+      "parent": "Cusco"
+    },
+    {
+      "id": "1986161",
+      "ubigeo": "2001",
+      "name": "Piura",
+      "msmeCount": 28068,
+      "surfaceKm2": 6148.50369616736,
+      "densityKm2": 4.565013113271128,
+      "parent": "Piura"
+    },
+    {
+      "id": "1953192",
+      "ubigeo": "0218",
+      "name": "Santa",
+      "msmeCount": 27719,
+      "surfaceKm2": 3991.3316750624103,
+      "densityKm2": 6.944799945638838,
+      "parent": "Ancash"
+    },
+    {
+      "id": "1913491",
+      "ubigeo": "2111",
+      "name": "San Román",
+      "msmeCount": 26152,
+      "surfaceKm2": 2261.9519038495687,
+      "densityKm2": 11.561695876686175,
+      "parent": "Puno"
+    },
+    {
+      "id": "1874310",
+      "ubigeo": "2301",
+      "name": "Tacna",
+      "msmeCount": 25546,
+      "surfaceKm2": 8209.873299403947,
+      "densityKm2": 3.111619274545283,
+      "parent": "Tacna"
+    },
+    {
+      "id": "1921999",
+      "ubigeo": "2501",
+      "name": "Coronel Portillo",
+      "msmeCount": 19116,
+      "surfaceKm2": 38578.301260653585,
+      "densityKm2": 0.49551170931148825,
+      "parent": "Ucayali"
+    },
+    {
+      "id": "1899015",
+      "ubigeo": "1101",
+      "name": "Ica",
+      "msmeCount": 18159,
+      "surfaceKm2": 7853.839374586848,
+      "densityKm2": 2.312117568734369,
+      "parent": "Ica"
+    },
+    {
+      "id": "1896113",
+      "ubigeo": "0601",
+      "name": "Cajamarca",
+      "msmeCount": 17358,
+      "surfaceKm2": 2988.2229072267787,
+      "densityKm2": 5.808803606324368,
+      "parent": "Cajamarca"
+    },
+    {
+      "id": "1994082",
+      "ubigeo": "1601",
+      "name": "Maynas",
+      "msmeCount": 16858,
+      "surfaceKm2": 76512.7365882066,
+      "densityKm2": 0.2203293301444721,
+      "parent": "Loreto"
+    },
+    {
+      "id": "1930903",
+      "ubigeo": "0501",
+      "name": "Huamanga",
+      "msmeCount": 15258,
+      "surfaceKm2": 3010.6330455702,
+      "densityKm2": 5.068037110152096,
+      "parent": "Ayacucho"
+    },
+    {
+      "id": "1954498",
+      "ubigeo": "1001",
+      "name": "Huánuco",
+      "msmeCount": 14134,
+      "surfaceKm2": 4089.8283520235773,
+      "densityKm2": 3.4558907571284103,
+      "parent": "Huánuco"
+    },
+    {
+      "id": "1971670",
+      "ubigeo": "2209",
+      "name": "San Martín",
+      "msmeCount": 12579,
+      "surfaceKm2": 5555.701010938098,
+      "densityKm2": 2.2641607198145453,
+      "parent": "San Martín"
+    },
+    {
+      "id": "1913490",
+      "ubigeo": "2101",
+      "name": "Puno",
+      "msmeCount": 11291,
+      "surfaceKm2": 6555.4468864931905,
+      "densityKm2": 1.722384483545114,
+      "parent": "Puno"
+    },
+    {
+      "id": "1944669",
+      "ubigeo": "1508",
+      "name": "Huaura",
+      "msmeCount": 10838,
+      "surfaceKm2": 4948.397799884916,
+      "densityKm2": 2.1902038676543056,
+      "parent": "Lima"
+    },
+    {
+      "id": "1986163",
+      "ubigeo": "2006",
+      "name": "Sullana",
+      "msmeCount": 10567,
+      "surfaceKm2": 5349.034358192951,
+      "densityKm2": 1.9754967518230373,
+      "parent": "Piura"
+    },
+    {
+      "id": "1953183",
+      "ubigeo": "0201",
+      "name": "Huaraz",
+      "msmeCount": 10558,
+      "surfaceKm2": 2517.316225330398,
+      "densityKm2": 4.194149266492834,
+      "parent": "Ancash"
+    },
+    {
+      "id": "1944664",
+      "ubigeo": "1505",
+      "name": "Cañete",
+      "msmeCount": 9367,
+      "surfaceKm2": 4539.582774923065,
+      "densityKm2": 2.0634054855754336,
+      "parent": "Lima"
+    },
+    {
+      "id": "1899014",
+      "ubigeo": "1102",
+      "name": "Chincha",
+      "msmeCount": 9248,
+      "surfaceKm2": 2924.338556284597,
+      "densityKm2": 3.162424535327976,
+      "parent": "Ica"
+    },
+    {
+      "id": "1891290",
+      "ubigeo": "1701",
+      "name": "Tambopata",
+      "msmeCount": 9104,
+      "surfaceKm2": 36110.75590598538,
+      "densityKm2": 0.2521132491300468,
+      "parent": "Madre de Dios"
+    },
+    {
+      "id": "1969725",
+      "ubigeo": "1403",
+      "name": "Lambayeque",
+      "msmeCount": 8728,
+      "surfaceKm2": 9391.19091943845,
+      "densityKm2": 0.9293815954624309,
+      "parent": "Lambayeque"
+    },
+    {
+      "id": "1944667",
+      "ubigeo": "1506",
+      "name": "Huaral",
+      "msmeCount": 8400,
+      "surfaceKm2": 3673.7353828644427,
+      "densityKm2": 2.2865011016254657,
+      "parent": "Lima"
+    },
+    {
+      "id": "1901117",
+      "ubigeo": "0608",
+      "name": "Jaén",
+      "msmeCount": 8250,
+      "surfaceKm2": 5057.859940218785,
+      "densityKm2": 1.6311246451089223,
+      "parent": "Cajamarca"
+    },
+    {
+      "id": "1944660",
+      "ubigeo": "1502",
+      "name": "Barranca",
+      "msmeCount": 7394,
+      "surfaceKm2": 1375.2791277679505,
+      "densityKm2": 5.37636313291565,
+      "parent": "Lima"
+    },
+    {
+      "id": "1948259",
+      "ubigeo": "1203",
+      "name": "Chanchamayo",
+      "msmeCount": 7387,
+      "surfaceKm2": 4699.142894002812,
+      "densityKm2": 1.5719888002187619,
+      "parent": "Junín"
+    },
+    {
+      "id": "1923704",
+      "ubigeo": "0809",
+      "name": "La Convención",
+      "msmeCount": 7089,
+      "surfaceKm2": 31992.038676100576,
+      "densityKm2": 0.2215863787791613,
+      "parent": "Cusco"
+    },
+    {
+      "id": "1899018",
+      "ubigeo": "1105",
+      "name": "Pisco",
+      "msmeCount": 6915,
+      "surfaceKm2": 3969.6971471941265,
+      "densityKm2": 1.7419464869978007,
+      "parent": "Ica"
+    },
+    {
+      "id": "1986976",
+      "ubigeo": "2401",
+      "name": "Tumbes",
+      "msmeCount": 6649,
+      "surfaceKm2": 1783.0006977433768,
+      "densityKm2": 3.7291067852161746,
+      "parent": "Tumbes"
+    },
+    {
+      "id": "1986164",
+      "ubigeo": "2007",
+      "name": "Talara",
+      "msmeCount": 6529,
+      "surfaceKm2": 2940.7164340405147,
+      "densityKm2": 2.220207268005511,
+      "parent": "Piura"
+    },
+    {
+      "id": "1929523",
+      "ubigeo": "0301",
+      "name": "Abancay",
+      "msmeCount": 5860,
+      "surfaceKm2": 3467.2060922300725,
+      "densityKm2": 1.690121626496943,
+      "parent": "Apurímac"
+    },
+    {
+      "id": "1875892",
+      "ubigeo": "1801",
+      "name": "Mariscal Nieto",
+      "msmeCount": 5833,
+      "surfaceKm2": 8678.918554057635,
+      "densityKm2": 0.6720883441489275,
+      "parent": "Moquegua"
+    },
+    {
+      "id": "1971667",
+      "ubigeo": "2201",
+      "name": "Moyobamba",
+      "msmeCount": 5669,
+      "surfaceKm2": 3942.0883100014976,
+      "densityKm2": 1.4380702699168721,
+      "parent": "San Martín"
+    },
+    {
+      "id": "1954500",
+      "ubigeo": "1006",
+      "name": "Leoncio Prado",
+      "msmeCount": 5620,
+      "surfaceKm2": 4919.095457118687,
+      "densityKm2": 1.1424864691062249,
+      "parent": "Huánuco"
+    },
+    {
+      "id": "1948265",
+      "ubigeo": "1206",
+      "name": "Satipo",
+      "msmeCount": 5578,
+      "surfaceKm2": 19228.64487733183,
+      "densityKm2": 0.29008804497584567,
+      "parent": "Junín"
+    },
+    {
+      "id": "1948266",
+      "ubigeo": "1207",
+      "name": "Tarma",
+      "msmeCount": 5537,
+      "surfaceKm2": 2682.9462620522445,
+      "densityKm2": 2.0637759608962973,
+      "parent": "Junín"
+    },
+    {
+      "id": "1929524",
+      "ubigeo": "0302",
+      "name": "Andahuaylas",
+      "msmeCount": 5198,
+      "surfaceKm2": 4050.724742436331,
+      "densityKm2": 1.2832271582278962,
+      "parent": "Apurímac"
+    },
+    {
+      "id": "1971669",
+      "ubigeo": "2208",
+      "name": "Rioja",
+      "msmeCount": 5057,
+      "surfaceKm2": 2661.1164680049033,
+      "densityKm2": 1.900330203807781,
+      "parent": "San Martín"
+    },
+    {
+      "id": "1948455",
+      "ubigeo": "1901",
+      "name": "Pasco",
+      "msmeCount": 5039,
+      "surfaceKm2": 4771.078675465411,
+      "densityKm2": 1.0561552937519845,
+      "parent": "Pasco"
+    },
+    {
+      "id": "1967973",
+      "ubigeo": "1307",
+      "name": "Pacasmayo",
+      "msmeCount": 4965,
+      "surfaceKm2": 1117.8253468487708,
+      "densityKm2": 4.441659883627338,
+      "parent": "La Libertad"
+    },
+    {
+      "id": "1933556",
+      "ubigeo": "0901",
+      "name": "Huancavelica",
+      "msmeCount": 4640,
+      "surfaceKm2": 4213.061413601818,
+      "densityKm2": 1.10133690076765,
+      "parent": "Huancavelica"
+    },
+    {
+      "id": "1967963",
+      "ubigeo": "1302",
+      "name": "Ascope",
+      "msmeCount": 4584,
+      "surfaceKm2": 2651.5701002554897,
+      "densityKm2": 1.7287870305817346,
+      "parent": "La Libertad"
+    },
+    {
+      "id": "1891306",
+      "ubigeo": "0405",
+      "name": "Caylloma",
+      "msmeCount": 4560,
+      "surfaceKm2": 14112.122675336988,
+      "densityKm2": 0.3231264427689019,
+      "parent": "Arequipa"
+    },
+    {
+      "id": "1967969",
+      "ubigeo": "1304",
+      "name": "Chepén",
+      "msmeCount": 4426,
+      "surfaceKm2": 1151.661774302647,
+      "densityKm2": 3.8431422304348226,
+      "parent": "La Libertad"
+    },
+    {
+      "id": "1875891",
+      "ubigeo": "1803",
+      "name": "Ilo",
+      "msmeCount": 4189,
+      "surfaceKm2": 1363.993980765875,
+      "densityKm2": 3.0711279221686154,
+      "parent": "Moquegua"
+    },
+    {
+      "id": "1986160",
+      "ubigeo": "2005",
+      "name": "Paita",
+      "msmeCount": 4089,
+      "surfaceKm2": 1701.6069066694208,
+      "densityKm2": 2.4030226863638307,
+      "parent": "Piura"
+    },
+    {
+      "id": "1967978",
+      "ubigeo": "1312",
+      "name": "Virú",
+      "msmeCount": 3885,
+      "surfaceKm2": 3211.9626199917116,
+      "densityKm2": 1.209540850761839,
+      "parent": "La Libertad"
+    },
+    {
+      "id": "1948454",
+      "ubigeo": "1903",
+      "name": "Oxapampa",
+      "msmeCount": 3868,
+      "surfaceKm2": 17775.13973746557,
+      "densityKm2": 0.21760729069528598,
+      "parent": "Pasco"
+    },
+    {
+      "id": "1901115",
+      "ubigeo": "0604",
+      "name": "Chota",
+      "msmeCount": 3867,
+      "surfaceKm2": 3774.050120733383,
+      "densityKm2": 1.0246286817326513,
+      "parent": "Cajamarca"
+    },
+    {
+      "id": "1986159",
+      "ubigeo": "2004",
+      "name": "Morropón",
+      "msmeCount": 3701,
+      "surfaceKm2": 3833.961014543321,
+      "densityKm2": 0.9653201965176584,
+      "parent": "Piura"
+    },
+    {
+      "id": "1879621",
+      "ubigeo": "0402",
+      "name": "Camaná",
+      "msmeCount": 3659,
+      "surfaceKm2": 4009.7939548793606,
+      "densityKm2": 0.9125157155637652,
+      "parent": "Arequipa"
+    },
+    {
+      "id": "1930905",
+      "ubigeo": "0504",
+      "name": "Huanta",
+      "msmeCount": 3569,
+      "surfaceKm2": 3891.279581940247,
+      "densityKm2": 0.9171790216678407,
+      "parent": "Ayacucho"
+    },
+    {
+      "id": "1923700",
+      "ubigeo": "0806",
+      "name": "Canchis",
+      "msmeCount": 3525,
+      "surfaceKm2": 3962.706434363101,
+      "densityKm2": 0.8895435628116494,
+      "parent": "Cusco"
+    },
+    {
+      "id": "1973468",
+      "ubigeo": "0101",
+      "name": "Chachapoyas",
+      "msmeCount": 3519,
+      "surfaceKm2": 2987.754438252963,
+      "densityKm2": 1.1778076387220342,
+      "parent": "Amazonas"
+    },
+    {
+      "id": "1899016",
+      "ubigeo": "1103",
+      "name": "Nasca",
+      "msmeCount": 3398,
+      "surfaceKm2": 5211.605594343149,
+      "densityKm2": 0.652006361281119,
+      "parent": "Ica"
+    },
+    {
+      "id": "1967976",
+      "ubigeo": "1309",
+      "name": "Sánchez Carrión",
+      "msmeCount": 3361,
+      "surfaceKm2": 2508.791467477951,
+      "densityKm2": 1.339688867556123,
+      "parent": "La Libertad"
+    },
+    {
+      "id": "1994078",
+      "ubigeo": "1602",
+      "name": "Alto Amazonas",
+      "msmeCount": 3356,
+      "surfaceKm2": 19261.17923345615,
+      "densityKm2": 0.17423647635087255,
+      "parent": "Loreto"
+    },
+    {
+      "id": "1879096",
+      "ubigeo": "0407",
+      "name": "Islay",
+      "msmeCount": 3313,
+      "surfaceKm2": 3850.98420291455,
+      "densityKm2": 0.860299556018073,
+      "parent": "Arequipa"
+    },
+    {
+      "id": "1971671",
+      "ubigeo": "2210",
+      "name": "Tocache",
+      "msmeCount": 3296,
+      "surfaceKm2": 6053.1792837761905,
+      "densityKm2": 0.5445072490804926,
+      "parent": "San Martín"
+    },
+    {
+      "id": "1973472",
+      "ubigeo": "0107",
+      "name": "Utcubamba",
+      "msmeCount": 3192,
+      "surfaceKm2": 4000.598843300761,
+      "densityKm2": 0.7978805486446592,
+      "parent": "Amazonas"
+    },
+    {
+      "id": "1901116",
+      "ubigeo": "0606",
+      "name": "Cutervo",
+      "msmeCount": 3054,
+      "surfaceKm2": 3039.1934232515946,
+      "densityKm2": 1.004871877069464,
+      "parent": "Cajamarca"
+    },
+    {
+      "id": "1923708",
+      "ubigeo": "0813",
+      "name": "Urubamba",
+      "msmeCount": 2980,
+      "surfaceKm2": 1451.1002100834642,
+      "densityKm2": 2.0536142020326746,
+      "parent": "Cusco"
+    },
+    {
+      "id": "1953180",
+      "ubigeo": "0208",
+      "name": "Casma",
+      "msmeCount": 2935,
+      "surfaceKm2": 2281.970530858012,
+      "densityKm2": 1.2861691070552308,
+      "parent": "Ancash"
+    },
+    {
+      "id": "1986162",
+      "ubigeo": "2008",
+      "name": "Sechura",
+      "msmeCount": 2924,
+      "surfaceKm2": 6461.4638268433755,
+      "densityKm2": 0.45252903650912557,
+      "parent": "Piura"
+    },
+    {
+      "id": "1948263",
+      "ubigeo": "1204",
+      "name": "Jauja",
+      "msmeCount": 2903,
+      "surfaceKm2": 4374.478470771588,
+      "densityKm2": 0.6636219653146349,
+      "parent": "Junín"
+    },
+    {
+      "id": "1879290",
+      "ubigeo": "0403",
+      "name": "Caravelí",
+      "msmeCount": 2742,
+      "surfaceKm2": 13057.87714239794,
+      "densityKm2": 0.20998819104346858,
+      "parent": "Arequipa"
+    },
+    {
+      "id": "1923707",
+      "ubigeo": "0812",
+      "name": "Quispicanchi",
+      "msmeCount": 2739,
+      "surfaceKm2": 7374.720419915226,
+      "densityKm2": 0.3714039101202274,
+      "parent": "Cusco"
+    },
+    {
+      "id": "1918541",
+      "ubigeo": "2108",
+      "name": "Melgar",
+      "msmeCount": 2722,
+      "surfaceKm2": 6565.862432540098,
+      "densityKm2": 0.4145685396193955,
+      "parent": "Puno"
+    },
+    {
+      "id": "1973463",
+      "ubigeo": "0102",
+      "name": "Bagua",
+      "msmeCount": 2611,
+      "surfaceKm2": 5742.747980912822,
+      "densityKm2": 0.4546603836139395,
+      "parent": "Amazonas"
+    },
+    {
+      "id": "1986977",
+      "ubigeo": "2403",
+      "name": "Zarumilla",
+      "msmeCount": 2532,
+      "surfaceKm2": 754.7758653757182,
+      "densityKm2": 3.354638265678515,
+      "parent": "Tumbes"
+    },
+    {
+      "id": "1900265",
+      "ubigeo": "0609",
+      "name": "San Ignacio",
+      "msmeCount": 2475,
+      "surfaceKm2": 4931.4071201899205,
+      "densityKm2": 0.5018851495482859,
+      "parent": "Cajamarca"
+    },
+    {
+      "id": "1923698",
+      "ubigeo": "0804",
+      "name": "Calca",
+      "msmeCount": 2464,
+      "surfaceKm2": 3546.782531558626,
+      "densityKm2": 0.6947141467162917,
+      "parent": "Cusco"
+    },
+    {
+      "id": "1918540",
+      "ubigeo": "2102",
+      "name": "Azángaro",
+      "msmeCount": 2457,
+      "surfaceKm2": 5219.524632486642,
+      "densityKm2": 0.4707325231703058,
+      "parent": "Puno"
+    },
+    {
+      "id": "1922000",
+      "ubigeo": "2503",
+      "name": "Padre Abad",
+      "msmeCount": 2408,
+      "surfaceKm2": 9485.742475853396,
+      "densityKm2": 0.25385466726824263,
+      "parent": "Ucayali"
+    },
+    {
+      "id": "1930906",
+      "ubigeo": "0505",
+      "name": "La Mar",
+      "msmeCount": 2406,
+      "surfaceKm2": 4242.478134345512,
+      "densityKm2": 0.5671213672315542,
+      "parent": "Ayacucho"
+    },
+    {
+      "id": "1969724",
+      "ubigeo": "1402",
+      "name": "Ferreñafe",
+      "msmeCount": 2398,
+      "surfaceKm2": 1581.7105748979343,
+      "densityKm2": 1.5160801464292795,
+      "parent": "Lambayeque"
+    },
+    {
+      "id": "1923703",
+      "ubigeo": "0808",
+      "name": "Espinar",
+      "msmeCount": 2367,
+      "surfaceKm2": 5253.240265289144,
+      "densityKm2": 0.4505790484474857,
+      "parent": "Cusco"
+    },
+    {
+      "id": "1971666",
+      "ubigeo": "2206",
+      "name": "Mariscal Cáceres",
+      "msmeCount": 2325,
+      "surfaceKm2": 14313.31691737681,
+      "densityKm2": 0.1624361434474617,
+      "parent": "San Martín"
+    },
+    {
+      "id": "1896112",
+      "ubigeo": "0602",
+      "name": "Cajabamba",
+      "msmeCount": 2239,
+      "surfaceKm2": 1792.6845336991394,
+      "densityKm2": 1.248964866885924,
+      "parent": "Cajamarca"
+    },
+    {
+      "id": "1907872",
+      "ubigeo": "2104",
+      "name": "Chucuito",
+      "msmeCount": 2239,
+      "surfaceKm2": 3959.4193256796475,
+      "densityKm2": 0.5654869605445663,
+      "parent": "Puno"
+    },
+    {
+      "id": "1953186",
+      "ubigeo": "0212",
+      "name": "Huaylas",
+      "msmeCount": 2148,
+      "surfaceKm2": 2296.1457059067334,
+      "densityKm2": 0.9354807033692875,
+      "parent": "Ancash"
+    },
+    {
+      "id": "1907873",
+      "ubigeo": "2105",
+      "name": "El Collao",
+      "msmeCount": 2072,
+      "surfaceKm2": 5669.084858646119,
+      "densityKm2": 0.3654910892434289,
+      "parent": "Puno"
+    },
+    {
+      "id": "1953185",
+      "ubigeo": "0211",
+      "name": "Huarmey",
+      "msmeCount": 2065,
+      "surfaceKm2": 3936.0303523521075,
+      "densityKm2": 0.5246402631946143,
+      "parent": "Ancash"
+    },
+    {
+      "id": "1948260",
+      "ubigeo": "1209",
+      "name": "Chupaca",
+      "msmeCount": 2062,
+      "surfaceKm2": 1168.8535850769329,
+      "densityKm2": 1.7641217226230101,
+      "parent": "Junín"
+    },
+    {
+      "id": "1948261",
+      "ubigeo": "1202",
+      "name": "Concepción",
+      "msmeCount": 2055,
+      "surfaceKm2": 2255.2899781129986,
+      "densityKm2": 0.9111910308400425,
+      "parent": "Junín"
+    },
+    {
+      "id": "1971665",
+      "ubigeo": "2205",
+      "name": "Lamas",
+      "msmeCount": 2038,
+      "surfaceKm2": 4699.989849831519,
+      "densityKm2": 0.4336179577224101,
+      "parent": "San Martín"
+    },
+    {
+      "id": "1900934",
+      "ubigeo": "0603",
+      "name": "Celendín",
+      "msmeCount": 2008,
+      "surfaceKm2": 2661.309575639541,
+      "densityKm2": 0.7545157535900183,
+      "parent": "Cajamarca"
+    },
+    {
+      "id": "1923697",
+      "ubigeo": "0803",
+      "name": "Anta",
+      "msmeCount": 1981,
+      "surfaceKm2": 1949.3136685446013,
+      "densityKm2": 1.0162551219779095,
+      "parent": "Cusco"
+    },
+    {
+      "id": "1918542",
+      "ubigeo": "2110",
+      "name": "San Antonio de Putina",
+      "msmeCount": 1911,
+      "surfaceKm2": 3144.9423031442407,
+      "densityKm2": 0.6076423081241987,
+      "parent": "Puno"
+    },
+    {
+      "id": "1919867",
+      "ubigeo": "2103",
+      "name": "Carabaya",
+      "msmeCount": 1909,
+      "surfaceKm2": 11780.894638800853,
+      "densityKm2": 0.1620420229982052,
+      "parent": "Puno"
+    },
+    {
+      "id": "1933558",
+      "ubigeo": "0907",
+      "name": "Tayacaja",
+      "msmeCount": 1797,
+      "surfaceKm2": 3394.677784144465,
+      "densityKm2": 0.5293580464081908,
+      "parent": "Huancavelica"
+    },
+    {
+      "id": "1948267",
+      "ubigeo": "1208",
+      "name": "Yauli",
+      "msmeCount": 1780,
+      "surfaceKm2": 3652.038363234629,
+      "densityKm2": 0.4873990421128668,
+      "parent": "Junín"
+    },
+    {
+      "id": "1900935",
+      "ubigeo": "0607",
+      "name": "Hualgayoc",
+      "msmeCount": 1754,
+      "surfaceKm2": 790.9435034398236,
+      "densityKm2": 2.217604661232858,
+      "parent": "Cajamarca"
+    },
+    {
+      "id": "1971662",
+      "ubigeo": "2202",
+      "name": "Bellavista",
+      "msmeCount": 1747,
+      "surfaceKm2": 8105.224294528581,
+      "densityKm2": 0.21553999451678466,
+      "parent": "San Martín"
+    },
+    {
+      "id": "1923701",
+      "ubigeo": "0807",
+      "name": "Chumbivilcas",
+      "msmeCount": 1649,
+      "surfaceKm2": 5364.939454080793,
+      "densityKm2": 0.3073660036826143,
+      "parent": "Cusco"
+    },
+    {
+      "id": "1891288",
+      "ubigeo": "1702",
+      "name": "Manu",
+      "msmeCount": 1647,
+      "surfaceKm2": 28830.59606607416,
+      "densityKm2": 0.057126810566989115,
+      "parent": "Madre de Dios"
+    },
+    {
+      "id": "1929527",
+      "ubigeo": "0306",
+      "name": "Chincheros",
+      "msmeCount": 1639,
+      "surfaceKm2": 1514.0015436847978,
+      "densityKm2": 1.0825616439009562,
+      "parent": "Apurímac"
+    },
+    {
+      "id": "1953178",
+      "ubigeo": "0206",
+      "name": "Carhuaz",
+      "msmeCount": 1630,
+      "surfaceKm2": 816.7058473105249,
+      "densityKm2": 1.9958226151651972,
+      "parent": "Ancash"
+    },
+    {
+      "id": "1953194",
+      "ubigeo": "0220",
+      "name": "Yungay",
+      "msmeCount": 1465,
+      "surfaceKm2": 1368.5064305653086,
+      "densityKm2": 1.070510132272328,
+      "parent": "Ancash"
+    },
+    {
+      "id": "1953184",
+      "ubigeo": "0210",
+      "name": "Huari",
+      "msmeCount": 1461,
+      "surfaceKm2": 2801.7444113465926,
+      "densityKm2": 0.5214608420679617,
+      "parent": "Ancash"
+    },
+    {
+      "id": "1891398",
+      "ubigeo": "0404",
+      "name": "Castilla",
+      "msmeCount": 1404,
+      "surfaceKm2": 6944.6872057975515,
+      "densityKm2": 0.20216893265227484,
+      "parent": "Arequipa"
+    },
+    {
+      "id": "1994084",
+      "ubigeo": "1606",
+      "name": "Ucayali",
+      "msmeCount": 1399,
+      "surfaceKm2": 29855.043540672264,
+      "densityKm2": 0.046859754134811686,
+      "parent": "Loreto"
+    },
+    {
+      "id": "1967974",
+      "ubigeo": "1308",
+      "name": "Pataz",
+      "msmeCount": 1391,
+      "surfaceKm2": 4009.1801473746414,
+      "densityKm2": 0.3469537284102531,
+      "parent": "La Libertad"
+    },
+    {
+      "id": "1971668",
+      "ubigeo": "2207",
+      "name": "Picota",
+      "msmeCount": 1374,
+      "surfaceKm2": 2117.4343689142315,
+      "densityKm2": 0.6488985066888064,
+      "parent": "San Martín"
+    },
+    {
+      "id": "1994083",
+      "ubigeo": "1605",
+      "name": "Requena",
+      "msmeCount": 1374,
+      "surfaceKm2": 50583.65282785055,
+      "densityKm2": 0.027162925632834043,
+      "parent": "Loreto"
+    },
+    {
+      "id": "1919868",
+      "ubigeo": "2112",
+      "name": "Sandia",
+      "msmeCount": 1357,
+      "surfaceKm2": 12700.00484778193,
+      "densityKm2": 0.10685035291439292,
+      "parent": "Puno"
+    },
+    {
+      "id": "1986158",
+      "ubigeo": "2003",
+      "name": "Huancabamba",
+      "msmeCount": 1354,
+      "surfaceKm2": 4288.358760416899,
+      "densityKm2": 0.31573850875022613,
+      "parent": "Piura"
+    },
+    {
+      "id": "1929528",
+      "ubigeo": "0305",
+      "name": "Cotabambas",
+      "msmeCount": 1309,
+      "surfaceKm2": 2631.255074658855,
+      "densityKm2": 0.4974812258251752,
+      "parent": "Apurímac"
+    },
+    {
+      "id": "1944668",
+      "ubigeo": "1507",
+      "name": "Huarochirí",
+      "msmeCount": 1283,
+      "surfaceKm2": 5757.562768692854,
+      "densityKm2": 0.22283734481826256,
+      "parent": "Lima"
+    },
+    {
+      "id": "1954494",
+      "ubigeo": "1002",
+      "name": "Ambo",
+      "msmeCount": 1281,
+      "surfaceKm2": 1584.3168397101206,
+      "densityKm2": 0.8085503908639777,
+      "parent": "Huánuco"
+    },
+    {
+      "id": "1921998",
+      "ubigeo": "2502",
+      "name": "Atalaya",
+      "msmeCount": 1223,
+      "surfaceKm2": 39198.1754088813,
+      "densityKm2": 0.031200431837521178,
+      "parent": "Ucayali"
+    },
+    {
+      "id": "1994080",
+      "ubigeo": "1603",
+      "name": "Loreto",
+      "msmeCount": 1222,
+      "surfaceKm2": 68900.56113881279,
+      "densityKm2": 0.017735704612594626,
+      "parent": "Loreto"
+    },
+    {
+      "id": "1967972",
+      "ubigeo": "1306",
+      "name": "Otuzco",
+      "msmeCount": 1184,
+      "surfaceKm2": 2086.5757208786745,
+      "densityKm2": 0.5674368718818447,
+      "parent": "La Libertad"
+    },
+    {
+      "id": "1896114",
+      "ubigeo": "0610",
+      "name": "San Marcos",
+      "msmeCount": 1146,
+      "surfaceKm2": 1358.2929879046565,
+      "densityKm2": 0.8437060414836227,
+      "parent": "Cajamarca"
+    },
+    {
+      "id": "1986156",
+      "ubigeo": "2002",
+      "name": "Ayabaca",
+      "msmeCount": 1140,
+      "surfaceKm2": 5209.905741114339,
+      "densityKm2": 0.21881393956969497,
+      "parent": "Piura"
+    },
+    {
+      "id": "1900627",
+      "ubigeo": "0611",
+      "name": "San Miguel",
+      "msmeCount": 1133,
+      "surfaceKm2": 2545.2562002434006,
+      "densityKm2": 0.4451418289018026,
+      "parent": "Cajamarca"
+    },
+    {
+      "id": "1954497",
+      "ubigeo": "1005",
+      "name": "Huamalíes",
+      "msmeCount": 1129,
+      "surfaceKm2": 3171.5853724371545,
+      "densityKm2": 0.3559733910402159,
+      "parent": "Huánuco"
+    },
+    {
+      "id": "1933553",
+      "ubigeo": "0903",
+      "name": "Angaraes",
+      "msmeCount": 1128,
+      "surfaceKm2": 1949.851529147362,
+      "densityKm2": 0.5785055852397417,
+      "parent": "Huancavelica"
+    },
+    {
+      "id": "1954502",
+      "ubigeo": "1008",
+      "name": "Pachitea",
+      "msmeCount": 1112,
+      "surfaceKm2": 2647.9493733311483,
+      "densityKm2": 0.4199476059472739,
+      "parent": "Huánuco"
+    },
+    {
+      "id": "1930908",
+      "ubigeo": "0506",
+      "name": "Lucanas",
+      "msmeCount": 1100,
+      "surfaceKm2": 14527.043655317928,
+      "densityKm2": 0.07572084355906249,
+      "parent": "Ayacucho"
+    },
+    {
+      "id": "1973464",
+      "ubigeo": "0103",
+      "name": "Bongará",
+      "msmeCount": 1096,
+      "surfaceKm2": 2846.436169657945,
+      "densityKm2": 0.38504288685022786,
+      "parent": "Amazonas"
+    },
+    {
+      "id": "1948264",
+      "ubigeo": "1205",
+      "name": "Junín",
+      "msmeCount": 1080,
+      "surfaceKm2": 2654.9789179982367,
+      "densityKm2": 0.4067828910725525,
+      "parent": "Junín"
+    },
+    {
+      "id": "1907874",
+      "ubigeo": "2113",
+      "name": "Yunguyo",
+      "msmeCount": 1047,
+      "surfaceKm2": 421.8419047529738,
+      "densityKm2": 2.481972483537671,
+      "parent": "Puno"
+    },
+    {
+      "id": "1913488",
+      "ubigeo": "2106",
+      "name": "Huancané",
+      "msmeCount": 1040,
+      "surfaceKm2": 2890.0845568615805,
+      "densityKm2": 0.3598510630185034,
+      "parent": "Puno"
+    },
+    {
+      "id": "1933552",
+      "ubigeo": "0902",
+      "name": "Acobamba",
+      "msmeCount": 1026,
+      "surfaceKm2": 930.5124540014959,
+      "densityKm2": 1.1026182353474987,
+      "parent": "Huancavelica"
+    },
+    {
+      "id": "1973470",
+      "ubigeo": "0105",
+      "name": "Luya",
+      "msmeCount": 971,
+      "surfaceKm2": 3251.6500713725104,
+      "densityKm2": 0.29861761834358275,
+      "parent": "Amazonas"
+    },
+    {
+      "id": "1954495",
+      "ubigeo": "1003",
+      "name": "Dos de Mayo",
+      "msmeCount": 958,
+      "surfaceKm2": 1465.4443623448744,
+      "densityKm2": 0.6537266269645974,
+      "parent": "Huánuco"
+    },
+    {
+      "id": "1930909",
+      "ubigeo": "0507",
+      "name": "Parinacochas",
+      "msmeCount": 914,
+      "surfaceKm2": 5963.17561446735,
+      "densityKm2": 0.15327403703867631,
+      "parent": "Ayacucho"
+    },
+    {
+      "id": "1986975",
+      "ubigeo": "2402",
+      "name": "Contralmirante Villar",
+      "msmeCount": 870,
+      "surfaceKm2": 2141.3453309971674,
+      "densityKm2": 0.4062866401818824,
+      "parent": "Tumbes"
+    },
+    {
+      "id": "1916262",
+      "ubigeo": "2107",
+      "name": "Lampa",
+      "msmeCount": 854,
+      "surfaceKm2": 5747.225889950174,
+      "densityKm2": 0.1485934286128092,
+      "parent": "Puno"
+    },
+    {
+      "id": "1973471",
+      "ubigeo": "0106",
+      "name": "Rodríguez de Mendoza",
+      "msmeCount": 851,
+      "surfaceKm2": 2597.0339835349796,
+      "densityKm2": 0.32768150335932555,
+      "parent": "Amazonas"
+    },
+    {
+      "id": "1900626",
+      "ubigeo": "0605",
+      "name": "Contumazá",
+      "msmeCount": 841,
+      "surfaceKm2": 2078.804841710362,
+      "densityKm2": 0.4045593810085881,
+      "parent": "Cajamarca"
+    },
+    {
+      "id": "1954503",
+      "ubigeo": "1009",
+      "name": "Puerto Inca",
+      "msmeCount": 835,
+      "surfaceKm2": 10244.323463260092,
+      "densityKm2": 0.08150855476153372,
+      "parent": "Huánuco"
+    },
+    {
+      "id": "1953174",
+      "ubigeo": "0205",
+      "name": "Bolognesi",
+      "msmeCount": 821,
+      "surfaceKm2": 3140.042459135609,
+      "densityKm2": 0.26146143266674327,
+      "parent": "Ancash"
+    },
+    {
+      "id": "1971663",
+      "ubigeo": "2203",
+      "name": "El Dorado",
+      "msmeCount": 784,
+      "surfaceKm2": 1298.5883403507596,
+      "densityKm2": 0.6037325114040644,
+      "parent": "San Martín"
+    },
+    {
+      "id": "1930902",
+      "ubigeo": "0502",
+      "name": "Cangallo",
+      "msmeCount": 767,
+      "surfaceKm2": 1877.6759248554142,
+      "densityKm2": 0.4084836951078557,
+      "parent": "Ayacucho"
+    },
+    {
+      "id": "1994081",
+      "ubigeo": "1604",
+      "name": "Mariscal Ramón Castilla",
+      "msmeCount": 735,
+      "surfaceKm2": 37613.06649553862,
+      "densityKm2": 0.019541081557048274,
+      "parent": "Loreto"
+    },
+    {
+      "id": "1994079",
+      "ubigeo": "1607",
+      "name": "Datem del Marañón",
+      "msmeCount": 717,
+      "surfaceKm2": 47874.317383516645,
+      "densityKm2": 0.014976714848092362,
+      "parent": "Loreto"
+    },
+    {
+      "id": "1900964",
+      "ubigeo": "0613",
+      "name": "Santa Cruz",
+      "msmeCount": 702,
+      "surfaceKm2": 1387.381568396282,
+      "densityKm2": 0.5059891352106284,
+      "parent": "Cajamarca"
+    },
+    {
+      "id": "1971664",
+      "ubigeo": "2204",
+      "name": "Huallaga",
+      "msmeCount": 690,
+      "surfaceKm2": 2426.7072389248397,
+      "densityKm2": 0.28433590543278997,
+      "parent": "San Martín"
+    },
+    {
+      "id": "1953193",
+      "ubigeo": "0219",
+      "name": "Sihuas",
+      "msmeCount": 683,
+      "surfaceKm2": 1461.8715153168223,
+      "densityKm2": 0.467209322326783,
+      "parent": "Ancash"
+    },
+    {
+      "id": "1967975",
+      "ubigeo": "1310",
+      "name": "Santiago de Chuco",
+      "msmeCount": 683,
+      "surfaceKm2": 2680.775733800231,
+      "densityKm2": 0.2547770003243757,
+      "parent": "La Libertad"
+    },
+    {
+      "id": "1953189",
+      "ubigeo": "0215",
+      "name": "Pallasca",
+      "msmeCount": 682,
+      "surfaceKm2": 2075.5880778505802,
+      "densityKm2": 0.3285815751583328,
+      "parent": "Ancash"
+    },
+    {
+      "id": "1923706",
+      "ubigeo": "0811",
+      "name": "Paucartambo",
+      "msmeCount": 655,
+      "surfaceKm2": 5805.6211312270525,
+      "densityKm2": 0.112821692148823,
+      "parent": "Cusco"
+    },
+    {
+      "id": "1933555",
+      "ubigeo": "0905",
+      "name": "Churcampa",
+      "msmeCount": 649,
+      "surfaceKm2": 1210.1068278778446,
+      "densityKm2": 0.5363162863382455,
+      "parent": "Huancavelica"
+    },
+    {
+      "id": "1948453",
+      "ubigeo": "1902",
+      "name": "Daniel Alcides Carrión",
+      "msmeCount": 639,
+      "surfaceKm2": 1527.1224031421498,
+      "densityKm2": 0.4184340421469933,
+      "parent": "Pasco"
+    },
+    {
+      "id": "1944672",
+      "ubigeo": "1509",
+      "name": "Oyón",
+      "msmeCount": 617,
+      "surfaceKm2": 1883.4782314037793,
+      "densityKm2": 0.3275854160205198,
+      "parent": "Lima"
+    },
+    {
+      "id": "1953190",
+      "ubigeo": "0216",
+      "name": "Pomabamba",
+      "msmeCount": 612,
+      "surfaceKm2": 925.1561538175587,
+      "densityKm2": 0.6615099488606836,
+      "parent": "Ancash"
+    },
+    {
+      "id": "1923699",
+      "ubigeo": "0805",
+      "name": "Canas",
+      "msmeCount": 603,
+      "surfaceKm2": 2142.8413534405367,
+      "densityKm2": 0.28140207348146695,
+      "parent": "Cusco"
+    },
+    {
+      "id": "1891289",
+      "ubigeo": "1703",
+      "name": "Tahuamanu",
+      "msmeCount": 591,
+      "surfaceKm2": 19967.24719584423,
+      "densityKm2": 0.02959847164725864,
+      "parent": "Madre de Dios"
+    },
+    {
+      "id": "1954501",
+      "ubigeo": "1007",
+      "name": "Marañón",
+      "msmeCount": 591,
+      "surfaceKm2": 4971.953246777008,
+      "densityKm2": 0.11886676536693233,
+      "parent": "Huánuco"
+    },
+    {
+      "id": "1973469",
+      "ubigeo": "0104",
+      "name": "Condorcanqui",
+      "msmeCount": 590,
+      "surfaceKm2": 17955.136786912695,
+      "densityKm2": 0.032859677261275144,
+      "parent": "Amazonas"
+    },
+    {
+      "id": "1953191",
+      "ubigeo": "0217",
+      "name": "Recuay",
+      "msmeCount": 588,
+      "surfaceKm2": 2335.6377928911947,
+      "densityKm2": 0.25175136392708297,
+      "parent": "Ancash"
+    },
+    {
+      "id": "1930912",
+      "ubigeo": "0510",
+      "name": "Víctor Fajardo",
+      "msmeCount": 578,
+      "surfaceKm2": 2273.220765274405,
+      "densityKm2": 0.25426478977734857,
+      "parent": "Ayacucho"
+    },
+    {
+      "id": "1923696",
+      "ubigeo": "0802",
+      "name": "Acomayo",
+      "msmeCount": 549,
+      "surfaceKm2": 934.0332471687346,
+      "densityKm2": 0.58777350984469,
+      "parent": "Cusco"
+    },
+    {
+      "id": "1967970",
+      "ubigeo": "1311",
+      "name": "Gran Chimú",
+      "msmeCount": 494,
+      "surfaceKm2": 1293.736840713023,
+      "densityKm2": 0.38183963264719245,
+      "parent": "La Libertad"
+    },
+    {
+      "id": "1929526",
+      "ubigeo": "0304",
+      "name": "Aymaraes",
+      "msmeCount": 484,
+      "surfaceKm2": 4143.391489493956,
+      "densityKm2": 0.11681251970209366,
+      "parent": "Apurímac"
+    },
+    {
+      "id": "1929529",
+      "ubigeo": "0307",
+      "name": "Grau",
+      "msmeCount": 455,
+      "surfaceKm2": 2135.8507037840154,
+      "densityKm2": 0.21302987104571106,
+      "parent": "Apurímac"
+    },
+    {
+      "id": "1944663",
+      "ubigeo": "1504",
+      "name": "Canta",
+      "msmeCount": 451,
+      "surfaceKm2": 1697.0111618474011,
+      "densityKm2": 0.26576136335428235,
+      "parent": "Lima"
+    },
+    {
+      "id": "1923705",
+      "ubigeo": "0810",
+      "name": "Paruro",
+      "msmeCount": 420,
+      "surfaceKm2": 1974.8216119354763,
+      "densityKm2": 0.21267743752731563,
+      "parent": "Cusco"
+    },
+    {
+      "id": "1875890",
+      "ubigeo": "1802",
+      "name": "General Sánchez Cerro",
+      "msmeCount": 419,
+      "surfaceKm2": 5753.117085516635,
+      "densityKm2": 0.07283008389570668,
+      "parent": "Moquegua"
+    },
+    {
+      "id": "1930913",
+      "ubigeo": "0511",
+      "name": "Vilcas Huamán",
+      "msmeCount": 414,
+      "surfaceKm2": 1184.246941993196,
+      "densityKm2": 0.3495892497752201,
+      "parent": "Ayacucho"
+    },
+    {
+      "id": "1899017",
+      "ubigeo": "1104",
+      "name": "Palpa",
+      "msmeCount": 411,
+      "surfaceKm2": 1222.4455928099196,
+      "densityKm2": 0.33621128205409395,
+      "parent": "Ica"
+    },
+    {
+      "id": "1895123",
+      "ubigeo": "0408",
+      "name": "La Unión",
+      "msmeCount": 387,
+      "surfaceKm2": 4910.285883885434,
+      "densityKm2": 0.078814148330967,
+      "parent": "Arequipa"
+    },
+    {
+      "id": "1954499",
+      "ubigeo": "1010",
+      "name": "Lauricocha",
+      "msmeCount": 371,
+      "surfaceKm2": 1930.0682789135453,
+      "densityKm2": 0.19222117893613566,
+      "parent": "Huánuco"
+    },
+    {
+      "id": "1929525",
+      "ubigeo": "0303",
+      "name": "Antabamba",
+      "msmeCount": 361,
+      "surfaceKm2": 3240.3935943382703,
+      "densityKm2": 0.11140621948850656,
+      "parent": "Apurímac"
+    },
+    {
+      "id": "1953179",
+      "ubigeo": "0207",
+      "name": "Carlos Fermín Fitzcarrald",
+      "msmeCount": 354,
+      "surfaceKm2": 629.5922807393347,
+      "densityKm2": 0.5622686472335641,
+      "parent": "Ancash"
+    },
+    {
+      "id": "1930904",
+      "ubigeo": "0503",
+      "name": "Huancasancos",
+      "msmeCount": 352,
+      "surfaceKm2": 2849.6565935074786,
+      "densityKm2": 0.12352365572819544,
+      "parent": "Ayacucho"
+    },
+    {
+      "id": "1967971",
+      "ubigeo": "1305",
+      "name": "Julcán",
+      "msmeCount": 345,
+      "surfaceKm2": 1113.9873684530455,
+      "densityKm2": 0.3096983051783515,
+      "parent": "La Libertad"
+    },
+    {
+      "id": "1930911",
+      "ubigeo": "0509",
+      "name": "Sucre",
+      "msmeCount": 299,
+      "surfaceKm2": 1791.5131754460544,
+      "densityKm2": 0.16689801900315604,
+      "parent": "Ayacucho"
+    },
+    {
+      "id": "1953187",
+      "ubigeo": "0213",
+      "name": "Mariscal Luzuriaga",
+      "msmeCount": 298,
+      "surfaceKm2": 739.1861911082098,
+      "densityKm2": 0.40314605925366326,
+      "parent": "Ancash"
+    },
+    {
+      "id": "1944673",
+      "ubigeo": "1510",
+      "name": "Yauyos",
+      "msmeCount": 287,
+      "surfaceKm2": 7021.356665495802,
+      "densityKm2": 0.04087529143909882,
+      "parent": "Lima"
+    },
+    {
+      "id": "1954504",
+      "ubigeo": "1011",
+      "name": "Yarowilca",
+      "msmeCount": 284,
+      "surfaceKm2": 767.5169514428886,
+      "densityKm2": 0.37002440071987464,
+      "parent": "Huánuco"
+    },
+    {
+      "id": "1900628",
+      "ubigeo": "0612",
+      "name": "San Pablo",
+      "msmeCount": 280,
+      "surfaceKm2": 667.7117257551199,
+      "densityKm2": 0.4193426432392602,
+      "parent": "Cajamarca"
+    },
+    {
+      "id": "1933557",
+      "ubigeo": "0906",
+      "name": "Huaytará",
+      "msmeCount": 256,
+      "surfaceKm2": 6494.008794274667,
+      "densityKm2": 0.039420950619238164,
+      "parent": "Huancavelica"
+    },
+    {
+      "id": "1954496",
+      "ubigeo": "1004",
+      "name": "Huacaybamba",
+      "msmeCount": 249,
+      "surfaceKm2": 1708.4702522253808,
+      "densityKm2": 0.14574441648934958,
+      "parent": "Huánuco"
+    },
+    {
+      "id": "1895122",
+      "ubigeo": "0406",
+      "name": "Condesuyos",
+      "msmeCount": 242,
+      "surfaceKm2": 6871.215206327841,
+      "densityKm2": 0.03521938881744489,
+      "parent": "Arequipa"
+    },
+    {
+      "id": "1967968",
+      "ubigeo": "1303",
+      "name": "Bolívar",
+      "msmeCount": 237,
+      "surfaceKm2": 1741.4843340679924,
+      "densityKm2": 0.13609080217585628,
+      "parent": "La Libertad"
+    },
+    {
+      "id": "1933554",
+      "ubigeo": "0904",
+      "name": "Castrovirreyna",
+      "msmeCount": 232,
+      "surfaceKm2": 3970.766788817012,
+      "densityKm2": 0.05842700222369857,
+      "parent": "Huancavelica"
+    },
+    {
+      "id": "1953172",
+      "ubigeo": "0203",
+      "name": "Antonio Raymondi",
+      "msmeCount": 228,
+      "surfaceKm2": 561.2107817658515,
+      "densityKm2": 0.4062644685524346,
+      "parent": "Ancash"
+    },
+    {
+      "id": "1953182",
+      "ubigeo": "0209",
+      "name": "Corongo",
+      "msmeCount": 224,
+      "surfaceKm2": 1019.3748738056261,
+      "densityKm2": 0.2197425164735934,
+      "parent": "Ancash"
+    },
+    {
+      "id": "1874309",
+      "ubigeo": "2303",
+      "name": "Jorge Basadre",
+      "msmeCount": 223,
+      "surfaceKm2": 2738.222955304201,
+      "densityKm2": 0.08143967954400044,
+      "parent": "Tacna"
+    },
+    {
+      "id": "1913489",
+      "ubigeo": "2109",
+      "name": "Moho",
+      "msmeCount": 218,
+      "surfaceKm2": 1035.8790418788947,
+      "densityKm2": 0.2104492814185988,
+      "parent": "Puno"
+    },
+    {
+      "id": "1944661",
+      "ubigeo": "1503",
+      "name": "Cajatambo",
+      "msmeCount": 207,
+      "surfaceKm2": 1532.7012299401663,
+      "densityKm2": 0.13505567553311149,
+      "parent": "Lima"
+    },
+    {
+      "id": "1953173",
+      "ubigeo": "0204",
+      "name": "Asunción",
+      "msmeCount": 190,
+      "surfaceKm2": 529.9488537429758,
+      "densityKm2": 0.35852516456644634,
+      "parent": "Ancash"
+    },
+    {
+      "id": "1930910",
+      "ubigeo": "0508",
+      "name": "Páucar del Sara Sara",
+      "msmeCount": 187,
+      "surfaceKm2": 2090.5186071916473,
+      "densityKm2": 0.08945148794978262,
+      "parent": "Ayacucho"
+    },
+    {
+      "id": "7918696",
+      "ubigeo": "1608",
+      "name": "Putumayo",
+      "msmeCount": 181,
+      "surfaceKm2": 45961.04617698596,
+      "densityKm2": 0.003938117494171227,
+      "parent": "Loreto"
+    },
+    {
+      "id": "1874311",
+      "ubigeo": "2304",
+      "name": "Tarata",
+      "msmeCount": 175,
+      "surfaceKm2": 2762.4039301731814,
+      "densityKm2": 0.0633506193965735,
+      "parent": "Tacna"
+    },
+    {
+      "id": "1953188",
+      "ubigeo": "0214",
+      "name": "Ocros",
+      "msmeCount": 144,
+      "surfaceKm2": 1940.8952490671556,
+      "densityKm2": 0.07419256658452336,
+      "parent": "Ancash"
+    },
+    {
+      "id": "1953171",
+      "ubigeo": "0202",
+      "name": "Aija",
+      "msmeCount": 132,
+      "surfaceKm2": 699.9556619890054,
+      "densityKm2": 0.18858337344526457,
+      "parent": "Ancash"
+    },
+    {
+      "id": "1874308",
+      "ubigeo": "2302",
+      "name": "Candarave",
+      "msmeCount": 131,
+      "surfaceKm2": 2316.818906125342,
+      "densityKm2": 0.05654304687071333,
+      "parent": "Tacna"
+    },
+    {
+      "id": "1922001",
+      "ubigeo": "2504",
+      "name": "Purús",
+      "msmeCount": 57,
+      "surfaceKm2": 18492.93233558492,
+      "densityKm2": 0.0030822586145690953,
+      "parent": "Ucayali"
+    }
+  ]
+}

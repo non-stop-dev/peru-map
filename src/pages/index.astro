@@ -1,0 +1,151 @@
+---
+import "../styles/global.css";
+import ChoroplethMap from "../components/map/ChoroplethMap";
+
+const title = "Densidad de MIPYMES por Zona Geográfica - Perú 2021";
+---
+
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Visualización de la densidad de MIPYMES peruanas por zona geográfica basado en el V Censo Económico 2022"
+    />
+    <title>{title}</title>
+  </head>
+  <body class="min-h-screen bg-slate-100">
+    <header class="bg-white shadow-sm">
+      <div class="max-w-7xl mx-auto px-4 py-4">
+        <h1 class="text-xl font-bold text-slate-800">{title}</h1>
+        <p class="text-sm text-slate-500 mt-1">
+          Fuente: V Censo Nacional Económico 2022 (INEI)
+        </p>
+      </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 py-6">
+      <div
+        class="bg-white rounded-xl shadow-lg overflow-hidden"
+        style="height: calc(100vh - 160px);"
+      >
+        <ChoroplethMap
+          client:only="react"
+          legendTitle="Número de Empresas"
+          className="h-full"
+        />
+      </div>
+
+      <!-- Methodological Notes Section -->
+      <section
+        class="mt-6 bg-white rounded-xl shadow-lg p-6 border-l-4 border-amber-500"
+      >
+        <h2
+          class="text-lg font-bold text-slate-800 mb-4 flex items-center gap-2"
+        >
+          <span class="text-amber-500">⚠</span> Notas Metodológicas
+        </h2>
+
+        <div class="space-y-4 text-sm text-slate-600">
+          <!-- GNN Robustness -->
+          <div class="space-y-3">
+            <h3 class="font-semibold text-slate-700 mb-1">
+              Robustez del modelo GNN
+            </h3>
+
+            <div>
+              <p class="font-medium text-slate-600 mb-1">
+                1. Aprende "Leyes Universales", no locales
+              </p>
+              <p>
+                En una regresión logística tradicional (Logit), si incluyes
+                efectos por región y tienes solo 200 datos, el error estándar de
+                ese coeficiente regional será muy alto ("ruido"). El modelo <strong
+                  >GraphSAGE</strong
+                > utilizado aprende <strong>funciones de agregación</strong>:
+                "Si una empresa tiene alta productividad y sus vecinos también,
+                su probabilidad de sobrevivir aumenta X%". Esta regla se entrena
+                con los 1.3 millones de registros nacionales. Cuando el modelo
+                llega a una región con solo 200 empresas, aplica esa misma regla
+                universal—no necesita "re-aprender" qué significa ser formal en
+                esa región específica.
+              </p>
+            </div>
+
+            <div>
+              <p class="font-medium text-slate-600 mb-1">
+                2. Clasificación por características
+              </p>
+              <p>
+                El GNN predice según las <strong
+                  >características de la empresa</strong
+                > y su
+                <strong>posición en la red</strong> (quiénes son sus vecinos en el
+                distrito o sector). Si una empresa en una región pequeña tiene características
+                idénticas a una exitosa en Lima, el modelo la clasificará positivamente.
+                La confiabilidad aquí viene de la
+                <em>calidad de los atributos</em> (ventas, régimen, productividad)
+                y no solo del conteo de registros en esa zona.
+              </p>
+            </div>
+
+            <div>
+              <p class="font-medium text-slate-600 mb-1">
+                3. El matiz: La riqueza del "Vecindario"
+              </p>
+              <p>
+                Donde sí afecta el tamaño de la muestra es en el <strong
+                  >mensaje del vecindario</strong
+                >: En Lima (alta densidad), una empresa recibe información de
+                muchos vecinos, lo que suaviza el ruido. En una región con solo
+                200 empresas, cada empresa tiene menos "vecinos" de los cuales
+                aprender. El "mensaje" que recibe una empresa desde su grafo es
+                más pobre o menos diverso, lo que podría hacer que la predicción
+                sea un poco más dependiente de los atributos propios de la
+                empresa que de la sinergia regional.
+              </p>
+            </div>
+          </div>
+
+          <!-- Sample Representativeness Disclaimer -->
+          <div class="bg-amber-50 border border-amber-200 rounded-lg p-4">
+            <h3 class="font-semibold text-amber-800 mb-1">
+              ⚠ Representatividad de la muestra
+            </h3>
+            <p class="text-amber-700">
+              El V Censo Nacional Económico 2022 representa una <strong
+                >submuestra territorial</strong
+              >, no la totalidad de empresas de cada distrito. Si un distrito
+              muestra solo 10 empresas con baja supervivencia, esto <strong
+                >no implica</strong
+              > que el riesgo de hacer empresa en dicha zona sea alto, ya que pueden
+              existir muchas más empresas exitosas no representadas en la base de
+              datos. <strong
+                >A mayor número de empresas por zona geográfica, mayor fidelidad
+                tendrá el indicador de supervivencia.</strong
+              >
+            </p>
+          </div>
+
+          <!-- Mapping Challenges -->
+          <div>
+            <h3 class="font-semibold text-slate-700 mb-1">
+              Limitaciones técnicas de mapeo
+            </h3>
+            <p>
+              Los límites geográficos provienen de fuentes externas sin códigos
+              UBIGEO, requiriendo mapeo por nombres (propenso a errores
+              tipográficos o variaciones). Distritos creados después del Censo
+              2017 carecen de datos oficiales de población y superficie, por lo
+              que se utilizaron fuentes alternativas y cálculos geodésicos con
+              Turf.js. Esto puede generar inconsistencias menores en algunas
+              zonas.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

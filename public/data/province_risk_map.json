@@ -1,0 +1,1178 @@
+{
+  "0101": {
+    "survival_prob": 0.9457,
+    "risk_score": 0.0543,
+    "risk_level": "Medio",
+    "msme_count": 3518
+  },
+  "0102": {
+    "survival_prob": 0.9548,
+    "risk_score": 0.0452,
+    "risk_level": "Bajo",
+    "msme_count": 2611
+  },
+  "0103": {
+    "survival_prob": 0.9616,
+    "risk_score": 0.0384,
+    "risk_level": "Bajo",
+    "msme_count": 1096
+  },
+  "0104": {
+    "survival_prob": 0.9659,
+    "risk_score": 0.0341,
+    "risk_level": "Bajo",
+    "msme_count": 590
+  },
+  "0105": {
+    "survival_prob": 0.954,
+    "risk_score": 0.046,
+    "risk_level": "Bajo",
+    "msme_count": 971
+  },
+  "0106": {
+    "survival_prob": 0.9333,
+    "risk_score": 0.0667,
+    "risk_level": "Medio",
+    "msme_count": 850
+  },
+  "0107": {
+    "survival_prob": 0.9644,
+    "risk_score": 0.0356,
+    "risk_level": "Bajo",
+    "msme_count": 3192
+  },
+  "0201": {
+    "survival_prob": 0.9626,
+    "risk_score": 0.0374,
+    "risk_level": "Bajo",
+    "msme_count": 10556
+  },
+  "0202": {
+    "survival_prob": 0.9619,
+    "risk_score": 0.0381,
+    "risk_level": "Bajo",
+    "msme_count": 132
+  },
+  "0203": {
+    "survival_prob": 0.9231,
+    "risk_score": 0.0769,
+    "risk_level": "Medio",
+    "msme_count": 228
+  },
+  "0204": {
+    "survival_prob": 0.9145,
+    "risk_score": 0.0855,
+    "risk_level": "Medio",
+    "msme_count": 190
+  },
+  "0205": {
+    "survival_prob": 0.9631,
+    "risk_score": 0.0369,
+    "risk_level": "Bajo",
+    "msme_count": 821
+  },
+  "0206": {
+    "survival_prob": 0.9738,
+    "risk_score": 0.0262,
+    "risk_level": "Muy Bajo",
+    "msme_count": 1630
+  },
+  "0207": {
+    "survival_prob": 0.9716,
+    "risk_score": 0.0284,
+    "risk_level": "Muy Bajo",
+    "msme_count": 354
+  },
+  "0208": {
+    "survival_prob": 0.9687,
+    "risk_score": 0.0313,
+    "risk_level": "Bajo",
+    "msme_count": 2935
+  },
+  "0209": {
+    "survival_prob": 0.9373,
+    "risk_score": 0.0627,
+    "risk_level": "Medio",
+    "msme_count": 224
+  },
+  "0210": {
+    "survival_prob": 0.9635,
+    "risk_score": 0.0365,
+    "risk_level": "Bajo",
+    "msme_count": 1461
+  },
+  "0211": {
+    "survival_prob": 0.9646,
+    "risk_score": 0.0354,
+    "risk_level": "Bajo",
+    "msme_count": 2065
+  },
+  "0212": {
+    "survival_prob": 0.96,
+    "risk_score": 0.04,
+    "risk_level": "Bajo",
+    "msme_count": 2148
+  },
+  "0213": {
+    "survival_prob": 0.9508,
+    "risk_score": 0.0492,
+    "risk_level": "Bajo",
+    "msme_count": 298
+  },
+  "0214": {
+    "survival_prob": 0.9183,
+    "risk_score": 0.0817,
+    "risk_level": "Medio",
+    "msme_count": 144
+  },
+  "0215": {
+    "survival_prob": 0.9541,
+    "risk_score": 0.0459,
+    "risk_level": "Bajo",
+    "msme_count": 682
+  },
+  "0216": {
+    "survival_prob": 0.9745,
+    "risk_score": 0.0255,
+    "risk_level": "Muy Bajo",
+    "msme_count": 612
+  },
+  "0217": {
+    "survival_prob": 0.9545,
+    "risk_score": 0.0455,
+    "risk_level": "Bajo",
+    "msme_count": 588
+  },
+  "0218": {
+    "survival_prob": 0.9617,
+    "risk_score": 0.0383,
+    "risk_level": "Bajo",
+    "msme_count": 27715
+  },
+  "0219": {
+    "survival_prob": 0.967,
+    "risk_score": 0.033,
+    "risk_level": "Bajo",
+    "msme_count": 683
+  },
+  "0220": {
+    "survival_prob": 0.9678,
+    "risk_score": 0.0322,
+    "risk_level": "Bajo",
+    "msme_count": 1465
+  },
+  "0301": {
+    "survival_prob": 0.9491,
+    "risk_score": 0.0509,
+    "risk_level": "Medio",
+    "msme_count": 5860
+  },
+  "0302": {
+    "survival_prob": 0.9741,
+    "risk_score": 0.0259,
+    "risk_level": "Muy Bajo",
+    "msme_count": 5198
+  },
+  "0303": {
+    "survival_prob": 0.9796,
+    "risk_score": 0.0204,
+    "risk_level": "Muy Bajo",
+    "msme_count": 361
+  },
+  "0304": {
+    "survival_prob": 0.9577,
+    "risk_score": 0.0423,
+    "risk_level": "Bajo",
+    "msme_count": 484
+  },
+  "0305": {
+    "survival_prob": 0.9741,
+    "risk_score": 0.0259,
+    "risk_level": "Muy Bajo",
+    "msme_count": 1309
+  },
+  "0306": {
+    "survival_prob": 0.9816,
+    "risk_score": 0.0184,
+    "risk_level": "Muy Bajo",
+    "msme_count": 1639
+  },
+  "0307": {
+    "survival_prob": 0.9776,
+    "risk_score": 0.0224,
+    "risk_level": "Muy Bajo",
+    "msme_count": 455
+  },
+  "0401": {
+    "survival_prob": 0.9257,
+    "risk_score": 0.0743,
+    "risk_level": "Medio",
+    "msme_count": 66641
+  },
+  "0402": {
+    "survival_prob": 0.9587,
+    "risk_score": 0.0413,
+    "risk_level": "Bajo",
+    "msme_count": 3659
+  },
+  "0403": {
+    "survival_prob": 0.956,
+    "risk_score": 0.044,
+    "risk_level": "Bajo",
+    "msme_count": 2742
+  },
+  "0404": {
+    "survival_prob": 0.9627,
+    "risk_score": 0.0373,
+    "risk_level": "Bajo",
+    "msme_count": 1403
+  },
+  "0405": {
+    "survival_prob": 0.9572,
+    "risk_score": 0.0428,
+    "risk_level": "Bajo",
+    "msme_count": 4560
+  },
+  "0406": {
+    "survival_prob": 0.9043,
+    "risk_score": 0.0957,
+    "risk_level": "Medio",
+    "msme_count": 242
+  },
+  "0407": {
+    "survival_prob": 0.9437,
+    "risk_score": 0.0563,
+    "risk_level": "Medio",
+    "msme_count": 3313
+  },
+  "0408": {
+    "survival_prob": 0.9789,
+    "risk_score": 0.0211,
+    "risk_level": "Muy Bajo",
+    "msme_count": 387
+  },
+  "0501": {
+    "survival_prob": 0.9718,
+    "risk_score": 0.0282,
+    "risk_level": "Muy Bajo",
+    "msme_count": 15256
+  },
+  "0502": {
+    "survival_prob": 0.9625,
+    "risk_score": 0.0375,
+    "risk_level": "Bajo",
+    "msme_count": 767
+  },
+  "0503": {
+    "survival_prob": 0.9708,
+    "risk_score": 0.0292,
+    "risk_level": "Muy Bajo",
+    "msme_count": 352
+  },
+  "0504": {
+    "survival_prob": 0.9811,
+    "risk_score": 0.0189,
+    "risk_level": "Muy Bajo",
+    "msme_count": 3569
+  },
+  "0505": {
+    "survival_prob": 0.9829,
+    "risk_score": 0.0171,
+    "risk_level": "Muy Bajo",
+    "msme_count": 2406
+  },
+  "0506": {
+    "survival_prob": 0.963,
+    "risk_score": 0.037,
+    "risk_level": "Bajo",
+    "msme_count": 1099
+  },
+  "0507": {
+    "survival_prob": 0.9624,
+    "risk_score": 0.0376,
+    "risk_level": "Bajo",
+    "msme_count": 914
+  },
+  "0508": {
+    "survival_prob": 0.9424,
+    "risk_score": 0.0576,
+    "risk_level": "Medio",
+    "msme_count": 187
+  },
+  "0509": {
+    "survival_prob": 0.9744,
+    "risk_score": 0.0256,
+    "risk_level": "Muy Bajo",
+    "msme_count": 299
+  },
+  "0510": {
+    "survival_prob": 0.9701,
+    "risk_score": 0.0299,
+    "risk_level": "Muy Bajo",
+    "msme_count": 578
+  },
+  "0511": {
+    "survival_prob": 0.9602,
+    "risk_score": 0.0398,
+    "risk_level": "Bajo",
+    "msme_count": 414
+  },
+  "0601": {
+    "survival_prob": 0.9677,
+    "risk_score": 0.0323,
+    "risk_level": "Bajo",
+    "msme_count": 17357
+  },
+  "0602": {
+    "survival_prob": 0.9698,
+    "risk_score": 0.0302,
+    "risk_level": "Bajo",
+    "msme_count": 2239
+  },
+  "0603": {
+    "survival_prob": 0.9664,
+    "risk_score": 0.0336,
+    "risk_level": "Bajo",
+    "msme_count": 2008
+  },
+  "0604": {
+    "survival_prob": 0.9723,
+    "risk_score": 0.0277,
+    "risk_level": "Muy Bajo",
+    "msme_count": 3867
+  },
+  "0605": {
+    "survival_prob": 0.9791,
+    "risk_score": 0.0209,
+    "risk_level": "Muy Bajo",
+    "msme_count": 841
+  },
+  "0606": {
+    "survival_prob": 0.9734,
+    "risk_score": 0.0266,
+    "risk_level": "Muy Bajo",
+    "msme_count": 3054
+  },
+  "0607": {
+    "survival_prob": 0.9767,
+    "risk_score": 0.0233,
+    "risk_level": "Muy Bajo",
+    "msme_count": 1754
+  },
+  "0608": {
+    "survival_prob": 0.9701,
+    "risk_score": 0.0299,
+    "risk_level": "Muy Bajo",
+    "msme_count": 8248
+  },
+  "0609": {
+    "survival_prob": 0.9812,
+    "risk_score": 0.0188,
+    "risk_level": "Muy Bajo",
+    "msme_count": 2475
+  },
+  "0610": {
+    "survival_prob": 0.951,
+    "risk_score": 0.049,
+    "risk_level": "Bajo",
+    "msme_count": 1146
+  },
+  "0611": {
+    "survival_prob": 0.9578,
+    "risk_score": 0.0422,
+    "risk_level": "Bajo",
+    "msme_count": 1133
+  },
+  "0612": {
+    "survival_prob": 0.9891,
+    "risk_score": 0.0109,
+    "risk_level": "Muy Bajo",
+    "msme_count": 280
+  },
+  "0613": {
+    "survival_prob": 0.9655,
+    "risk_score": 0.0345,
+    "risk_level": "Bajo",
+    "msme_count": 702
+  },
+  "0701": {
+    "survival_prob": 0.9548,
+    "risk_score": 0.0452,
+    "risk_level": "Bajo",
+    "msme_count": 40083
+  },
+  "0801": {
+    "survival_prob": 0.953,
+    "risk_score": 0.047,
+    "risk_level": "Bajo",
+    "msme_count": 29745
+  },
+  "0802": {
+    "survival_prob": 0.9731,
+    "risk_score": 0.0269,
+    "risk_level": "Muy Bajo",
+    "msme_count": 549
+  },
+  "0803": {
+    "survival_prob": 0.9797,
+    "risk_score": 0.0203,
+    "risk_level": "Muy Bajo",
+    "msme_count": 1981
+  },
+  "0804": {
+    "survival_prob": 0.9797,
+    "risk_score": 0.0203,
+    "risk_level": "Muy Bajo",
+    "msme_count": 2464
+  },
+  "0805": {
+    "survival_prob": 0.9599,
+    "risk_score": 0.0401,
+    "risk_level": "Bajo",
+    "msme_count": 603
+  },
+  "0806": {
+    "survival_prob": 0.9618,
+    "risk_score": 0.0382,
+    "risk_level": "Bajo",
+    "msme_count": 3525
+  },
+  "0807": {
+    "survival_prob": 0.9834,
+    "risk_score": 0.0166,
+    "risk_level": "Muy Bajo",
+    "msme_count": 1647
+  },
+  "0808": {
+    "survival_prob": 0.9544,
+    "risk_score": 0.0456,
+    "risk_level": "Bajo",
+    "msme_count": 2367
+  },
+  "0809": {
+    "survival_prob": 0.9691,
+    "risk_score": 0.0309,
+    "risk_level": "Bajo",
+    "msme_count": 7089
+  },
+  "0810": {
+    "survival_prob": 0.982,
+    "risk_score": 0.018,
+    "risk_level": "Muy Bajo",
+    "msme_count": 420
+  },
+  "0811": {
+    "survival_prob": 0.9709,
+    "risk_score": 0.0291,
+    "risk_level": "Muy Bajo",
+    "msme_count": 655
+  },
+  "0812": {
+    "survival_prob": 0.9696,
+    "risk_score": 0.0304,
+    "risk_level": "Bajo",
+    "msme_count": 2739
+  },
+  "0813": {
+    "survival_prob": 0.9639,
+    "risk_score": 0.0361,
+    "risk_level": "Bajo",
+    "msme_count": 2979
+  },
+  "0901": {
+    "survival_prob": 0.9524,
+    "risk_score": 0.0476,
+    "risk_level": "Bajo",
+    "msme_count": 4640
+  },
+  "0902": {
+    "survival_prob": 0.9227,
+    "risk_score": 0.0773,
+    "risk_level": "Medio",
+    "msme_count": 1026
+  },
+  "0903": {
+    "survival_prob": 0.9296,
+    "risk_score": 0.0704,
+    "risk_level": "Medio",
+    "msme_count": 1128
+  },
+  "0904": {
+    "survival_prob": 0.9705,
+    "risk_score": 0.0295,
+    "risk_level": "Muy Bajo",
+    "msme_count": 232
+  },
+  "0905": {
+    "survival_prob": 0.9426,
+    "risk_score": 0.0574,
+    "risk_level": "Medio",
+    "msme_count": 649
+  },
+  "0906": {
+    "survival_prob": 0.9247,
+    "risk_score": 0.0753,
+    "risk_level": "Medio",
+    "msme_count": 256
+  },
+  "0907": {
+    "survival_prob": 0.9362,
+    "risk_score": 0.0638,
+    "risk_level": "Medio",
+    "msme_count": 1797
+  },
+  "1001": {
+    "survival_prob": 0.9709,
+    "risk_score": 0.0291,
+    "risk_level": "Muy Bajo",
+    "msme_count": 14131
+  },
+  "1002": {
+    "survival_prob": 0.9795,
+    "risk_score": 0.0205,
+    "risk_level": "Muy Bajo",
+    "msme_count": 1281
+  },
+  "1003": {
+    "survival_prob": 0.9804,
+    "risk_score": 0.0196,
+    "risk_level": "Muy Bajo",
+    "msme_count": 958
+  },
+  "1004": {
+    "survival_prob": 0.9976,
+    "risk_score": 0.0024,
+    "risk_level": "Muy Bajo",
+    "msme_count": 249
+  },
+  "1005": {
+    "survival_prob": 0.9853,
+    "risk_score": 0.0147,
+    "risk_level": "Muy Bajo",
+    "msme_count": 1129
+  },
+  "1006": {
+    "survival_prob": 0.9646,
+    "risk_score": 0.0354,
+    "risk_level": "Bajo",
+    "msme_count": 5620
+  },
+  "1007": {
+    "survival_prob": 0.9768,
+    "risk_score": 0.0232,
+    "risk_level": "Muy Bajo",
+    "msme_count": 591
+  },
+  "1008": {
+    "survival_prob": 0.9811,
+    "risk_score": 0.0189,
+    "risk_level": "Muy Bajo",
+    "msme_count": 1112
+  },
+  "1009": {
+    "survival_prob": 0.9773,
+    "risk_score": 0.0227,
+    "risk_level": "Muy Bajo",
+    "msme_count": 835
+  },
+  "1010": {
+    "survival_prob": 0.9565,
+    "risk_score": 0.0435,
+    "risk_level": "Bajo",
+    "msme_count": 371
+  },
+  "1011": {
+    "survival_prob": 0.9878,
+    "risk_score": 0.0122,
+    "risk_level": "Muy Bajo",
+    "msme_count": 284
+  },
+  "1101": {
+    "survival_prob": 0.9332,
+    "risk_score": 0.0668,
+    "risk_level": "Medio",
+    "msme_count": 18158
+  },
+  "1102": {
+    "survival_prob": 0.9603,
+    "risk_score": 0.0397,
+    "risk_level": "Bajo",
+    "msme_count": 9247
+  },
+  "1103": {
+    "survival_prob": 0.9288,
+    "risk_score": 0.0712,
+    "risk_level": "Medio",
+    "msme_count": 3397
+  },
+  "1104": {
+    "survival_prob": 0.9295,
+    "risk_score": 0.0705,
+    "risk_level": "Medio",
+    "msme_count": 411
+  },
+  "1105": {
+    "survival_prob": 0.9594,
+    "risk_score": 0.0406,
+    "risk_level": "Bajo",
+    "msme_count": 6913
+  },
+  "1201": {
+    "survival_prob": 0.9534,
+    "risk_score": 0.0466,
+    "risk_level": "Bajo",
+    "msme_count": 36989
+  },
+  "1202": {
+    "survival_prob": 0.9736,
+    "risk_score": 0.0264,
+    "risk_level": "Muy Bajo",
+    "msme_count": 2054
+  },
+  "1203": {
+    "survival_prob": 0.9674,
+    "risk_score": 0.0326,
+    "risk_level": "Bajo",
+    "msme_count": 7387
+  },
+  "1204": {
+    "survival_prob": 0.9764,
+    "risk_score": 0.0236,
+    "risk_level": "Muy Bajo",
+    "msme_count": 2903
+  },
+  "1205": {
+    "survival_prob": 0.9698,
+    "risk_score": 0.0302,
+    "risk_level": "Bajo",
+    "msme_count": 1080
+  },
+  "1206": {
+    "survival_prob": 0.9638,
+    "risk_score": 0.0362,
+    "risk_level": "Bajo",
+    "msme_count": 5578
+  },
+  "1207": {
+    "survival_prob": 0.9728,
+    "risk_score": 0.0272,
+    "risk_level": "Muy Bajo",
+    "msme_count": 5537
+  },
+  "1208": {
+    "survival_prob": 0.8992,
+    "risk_score": 0.1008,
+    "risk_level": "Alto",
+    "msme_count": 1778
+  },
+  "1209": {
+    "survival_prob": 0.9667,
+    "risk_score": 0.0333,
+    "risk_level": "Bajo",
+    "msme_count": 2062
+  },
+  "1301": {
+    "survival_prob": 0.9586,
+    "risk_score": 0.0414,
+    "risk_level": "Bajo",
+    "msme_count": 55822
+  },
+  "1302": {
+    "survival_prob": 0.9743,
+    "risk_score": 0.0257,
+    "risk_level": "Muy Bajo",
+    "msme_count": 4584
+  },
+  "1303": {
+    "survival_prob": 0.995,
+    "risk_score": 0.005,
+    "risk_level": "Muy Bajo",
+    "msme_count": 237
+  },
+  "1304": {
+    "survival_prob": 0.9742,
+    "risk_score": 0.0258,
+    "risk_level": "Muy Bajo",
+    "msme_count": 4426
+  },
+  "1305": {
+    "survival_prob": 0.9938,
+    "risk_score": 0.0062,
+    "risk_level": "Muy Bajo",
+    "msme_count": 345
+  },
+  "1306": {
+    "survival_prob": 0.9773,
+    "risk_score": 0.0227,
+    "risk_level": "Muy Bajo",
+    "msme_count": 1184
+  },
+  "1307": {
+    "survival_prob": 0.969,
+    "risk_score": 0.031,
+    "risk_level": "Bajo",
+    "msme_count": 4964
+  },
+  "1308": {
+    "survival_prob": 0.949,
+    "risk_score": 0.051,
+    "risk_level": "Medio",
+    "msme_count": 1390
+  },
+  "1309": {
+    "survival_prob": 0.9736,
+    "risk_score": 0.0264,
+    "risk_level": "Muy Bajo",
+    "msme_count": 3361
+  },
+  "1310": {
+    "survival_prob": 0.9741,
+    "risk_score": 0.0259,
+    "risk_level": "Muy Bajo",
+    "msme_count": 683
+  },
+  "1311": {
+    "survival_prob": 0.9697,
+    "risk_score": 0.0303,
+    "risk_level": "Bajo",
+    "msme_count": 494
+  },
+  "1312": {
+    "survival_prob": 0.983,
+    "risk_score": 0.017,
+    "risk_level": "Muy Bajo",
+    "msme_count": 3884
+  },
+  "1401": {
+    "survival_prob": 0.9596,
+    "risk_score": 0.0404,
+    "risk_level": "Bajo",
+    "msme_count": 39177
+  },
+  "1402": {
+    "survival_prob": 0.9758,
+    "risk_score": 0.0242,
+    "risk_level": "Muy Bajo",
+    "msme_count": 2398
+  },
+  "1403": {
+    "survival_prob": 0.9691,
+    "risk_score": 0.0309,
+    "risk_level": "Bajo",
+    "msme_count": 8728
+  },
+  "1501": {
+    "survival_prob": 0.9486,
+    "risk_score": 0.0514,
+    "risk_level": "Medio",
+    "msme_count": 468404
+  },
+  "1502": {
+    "survival_prob": 0.9568,
+    "risk_score": 0.0432,
+    "risk_level": "Bajo",
+    "msme_count": 7394
+  },
+  "1503": {
+    "survival_prob": 0.9194,
+    "risk_score": 0.0806,
+    "risk_level": "Medio",
+    "msme_count": 207
+  },
+  "1504": {
+    "survival_prob": 0.9722,
+    "risk_score": 0.0278,
+    "risk_level": "Muy Bajo",
+    "msme_count": 451
+  },
+  "1505": {
+    "survival_prob": 0.9568,
+    "risk_score": 0.0432,
+    "risk_level": "Bajo",
+    "msme_count": 9366
+  },
+  "1506": {
+    "survival_prob": 0.9645,
+    "risk_score": 0.0355,
+    "risk_level": "Bajo",
+    "msme_count": 8400
+  },
+  "1507": {
+    "survival_prob": 0.9222,
+    "risk_score": 0.0778,
+    "risk_level": "Medio",
+    "msme_count": 1283
+  },
+  "1508": {
+    "survival_prob": 0.9389,
+    "risk_score": 0.0611,
+    "risk_level": "Medio",
+    "msme_count": 10838
+  },
+  "1509": {
+    "survival_prob": 0.9374,
+    "risk_score": 0.0626,
+    "risk_level": "Medio",
+    "msme_count": 617
+  },
+  "1510": {
+    "survival_prob": 0.9556,
+    "risk_score": 0.0444,
+    "risk_level": "Bajo",
+    "msme_count": 287
+  },
+  "1601": {
+    "survival_prob": 0.9632,
+    "risk_score": 0.0368,
+    "risk_level": "Bajo",
+    "msme_count": 16858
+  },
+  "1602": {
+    "survival_prob": 0.9676,
+    "risk_score": 0.0324,
+    "risk_level": "Bajo",
+    "msme_count": 3356
+  },
+  "1603": {
+    "survival_prob": 0.9698,
+    "risk_score": 0.0302,
+    "risk_level": "Bajo",
+    "msme_count": 1222
+  },
+  "1604": {
+    "survival_prob": 0.9706,
+    "risk_score": 0.0294,
+    "risk_level": "Muy Bajo",
+    "msme_count": 735
+  },
+  "1605": {
+    "survival_prob": 0.9904,
+    "risk_score": 0.0096,
+    "risk_level": "Muy Bajo",
+    "msme_count": 1374
+  },
+  "1606": {
+    "survival_prob": 0.9721,
+    "risk_score": 0.0279,
+    "risk_level": "Muy Bajo",
+    "msme_count": 1399
+  },
+  "1607": {
+    "survival_prob": 0.9584,
+    "risk_score": 0.0416,
+    "risk_level": "Bajo",
+    "msme_count": 717
+  },
+  "1608": {
+    "survival_prob": 0.9672,
+    "risk_score": 0.0328,
+    "risk_level": "Bajo",
+    "msme_count": 181
+  },
+  "1701": {
+    "survival_prob": 0.9637,
+    "risk_score": 0.0363,
+    "risk_level": "Bajo",
+    "msme_count": 9104
+  },
+  "1702": {
+    "survival_prob": 0.9802,
+    "risk_score": 0.0198,
+    "risk_level": "Muy Bajo",
+    "msme_count": 1647
+  },
+  "1703": {
+    "survival_prob": 0.9567,
+    "risk_score": 0.0433,
+    "risk_level": "Bajo",
+    "msme_count": 590
+  },
+  "1801": {
+    "survival_prob": 0.9406,
+    "risk_score": 0.0594,
+    "risk_level": "Medio",
+    "msme_count": 5833
+  },
+  "1802": {
+    "survival_prob": 0.9129,
+    "risk_score": 0.0871,
+    "risk_level": "Medio",
+    "msme_count": 419
+  },
+  "1803": {
+    "survival_prob": 0.9361,
+    "risk_score": 0.0639,
+    "risk_level": "Medio",
+    "msme_count": 4189
+  },
+  "1901": {
+    "survival_prob": 0.9314,
+    "risk_score": 0.0686,
+    "risk_level": "Medio",
+    "msme_count": 5039
+  },
+  "1902": {
+    "survival_prob": 0.9703,
+    "risk_score": 0.0297,
+    "risk_level": "Muy Bajo",
+    "msme_count": 639
+  },
+  "1903": {
+    "survival_prob": 0.9575,
+    "risk_score": 0.0425,
+    "risk_level": "Bajo",
+    "msme_count": 3867
+  },
+  "2001": {
+    "survival_prob": 0.9593,
+    "risk_score": 0.0407,
+    "risk_level": "Bajo",
+    "msme_count": 28064
+  },
+  "2002": {
+    "survival_prob": 0.984,
+    "risk_score": 0.016,
+    "risk_level": "Muy Bajo",
+    "msme_count": 1140
+  },
+  "2003": {
+    "survival_prob": 0.9615,
+    "risk_score": 0.0385,
+    "risk_level": "Bajo",
+    "msme_count": 1354
+  },
+  "2004": {
+    "survival_prob": 0.9673,
+    "risk_score": 0.0327,
+    "risk_level": "Bajo",
+    "msme_count": 3701
+  },
+  "2005": {
+    "survival_prob": 0.9387,
+    "risk_score": 0.0613,
+    "risk_level": "Medio",
+    "msme_count": 4089
+  },
+  "2006": {
+    "survival_prob": 0.9721,
+    "risk_score": 0.0279,
+    "risk_level": "Muy Bajo",
+    "msme_count": 10567
+  },
+  "2007": {
+    "survival_prob": 0.9327,
+    "risk_score": 0.0673,
+    "risk_level": "Medio",
+    "msme_count": 6529
+  },
+  "2008": {
+    "survival_prob": 0.9784,
+    "risk_score": 0.0216,
+    "risk_level": "Muy Bajo",
+    "msme_count": 2924
+  },
+  "2101": {
+    "survival_prob": 0.9762,
+    "risk_score": 0.0238,
+    "risk_level": "Muy Bajo",
+    "msme_count": 11288
+  },
+  "2102": {
+    "survival_prob": 0.9782,
+    "risk_score": 0.0218,
+    "risk_level": "Muy Bajo",
+    "msme_count": 2457
+  },
+  "2103": {
+    "survival_prob": 0.9642,
+    "risk_score": 0.0358,
+    "risk_level": "Bajo",
+    "msme_count": 1909
+  },
+  "2104": {
+    "survival_prob": 0.9764,
+    "risk_score": 0.0236,
+    "risk_level": "Muy Bajo",
+    "msme_count": 2239
+  },
+  "2105": {
+    "survival_prob": 0.9821,
+    "risk_score": 0.0179,
+    "risk_level": "Muy Bajo",
+    "msme_count": 2072
+  },
+  "2106": {
+    "survival_prob": 0.9817,
+    "risk_score": 0.0183,
+    "risk_level": "Muy Bajo",
+    "msme_count": 1040
+  },
+  "2107": {
+    "survival_prob": 0.9713,
+    "risk_score": 0.0287,
+    "risk_level": "Muy Bajo",
+    "msme_count": 854
+  },
+  "2108": {
+    "survival_prob": 0.9701,
+    "risk_score": 0.0299,
+    "risk_level": "Muy Bajo",
+    "msme_count": 2721
+  },
+  "2109": {
+    "survival_prob": 0.9634,
+    "risk_score": 0.0366,
+    "risk_level": "Bajo",
+    "msme_count": 218
+  },
+  "2110": {
+    "survival_prob": 0.9757,
+    "risk_score": 0.0243,
+    "risk_level": "Muy Bajo",
+    "msme_count": 1911
+  },
+  "2111": {
+    "survival_prob": 0.9755,
+    "risk_score": 0.0245,
+    "risk_level": "Muy Bajo",
+    "msme_count": 26151
+  },
+  "2112": {
+    "survival_prob": 0.9417,
+    "risk_score": 0.0583,
+    "risk_level": "Medio",
+    "msme_count": 1357
+  },
+  "2113": {
+    "survival_prob": 0.9759,
+    "risk_score": 0.0241,
+    "risk_level": "Muy Bajo",
+    "msme_count": 1047
+  },
+  "2201": {
+    "survival_prob": 0.9662,
+    "risk_score": 0.0338,
+    "risk_level": "Bajo",
+    "msme_count": 5668
+  },
+  "2202": {
+    "survival_prob": 0.9615,
+    "risk_score": 0.0385,
+    "risk_level": "Bajo",
+    "msme_count": 1746
+  },
+  "2203": {
+    "survival_prob": 0.9693,
+    "risk_score": 0.0307,
+    "risk_level": "Bajo",
+    "msme_count": 784
+  },
+  "2204": {
+    "survival_prob": 0.974,
+    "risk_score": 0.026,
+    "risk_level": "Muy Bajo",
+    "msme_count": 690
+  },
+  "2205": {
+    "survival_prob": 0.9779,
+    "risk_score": 0.0221,
+    "risk_level": "Muy Bajo",
+    "msme_count": 2038
+  },
+  "2206": {
+    "survival_prob": 0.9472,
+    "risk_score": 0.0528,
+    "risk_level": "Medio",
+    "msme_count": 2325
+  },
+  "2207": {
+    "survival_prob": 0.9639,
+    "risk_score": 0.0361,
+    "risk_level": "Bajo",
+    "msme_count": 1374
+  },
+  "2208": {
+    "survival_prob": 0.966,
+    "risk_score": 0.034,
+    "risk_level": "Bajo",
+    "msme_count": 5056
+  },
+  "2209": {
+    "survival_prob": 0.9579,
+    "risk_score": 0.0421,
+    "risk_level": "Bajo",
+    "msme_count": 12577
+  },
+  "2210": {
+    "survival_prob": 0.9701,
+    "risk_score": 0.0299,
+    "risk_level": "Muy Bajo",
+    "msme_count": 3296
+  },
+  "2301": {
+    "survival_prob": 0.9473,
+    "risk_score": 0.0527,
+    "risk_level": "Medio",
+    "msme_count": 25546
+  },
+  "2302": {
+    "survival_prob": 0.9548,
+    "risk_score": 0.0452,
+    "risk_level": "Bajo",
+    "msme_count": 131
+  },
+  "2303": {
+    "survival_prob": 0.8423,
+    "risk_score": 0.1577,
+    "risk_level": "Alto",
+    "msme_count": 223
+  },
+  "2304": {
+    "survival_prob": 0.9235,
+    "risk_score": 0.0765,
+    "risk_level": "Medio",
+    "msme_count": 175
+  },
+  "2401": {
+    "survival_prob": 0.9636,
+    "risk_score": 0.0364,
+    "risk_level": "Bajo",
+    "msme_count": 6649
+  },
+  "2402": {
+    "survival_prob": 0.9646,
+    "risk_score": 0.0354,
+    "risk_level": "Bajo",
+    "msme_count": 870
+  },
+  "2403": {
+    "survival_prob": 0.9655,
+    "risk_score": 0.0345,
+    "risk_level": "Bajo",
+    "msme_count": 2532
+  },
+  "2501": {
+    "survival_prob": 0.9703,
+    "risk_score": 0.0297,
+    "risk_level": "Muy Bajo",
+    "msme_count": 19115
+  },
+  "2502": {
+    "survival_prob": 0.9864,
+    "risk_score": 0.0136,
+    "risk_level": "Muy Bajo",
+    "msme_count": 1223
+  },
+  "2503": {
+    "survival_prob": 0.9677,
+    "risk_score": 0.0323,
+    "risk_level": "Bajo",
+    "msme_count": 2408
+  },
+  "2504": {
+    "survival_prob": 0.9466,
+    "risk_score": 0.0534,
+    "risk_level": "Medio",
+    "msme_count": 57
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "generatedAt": "2026-01-17T06:26:13.265Z",
+  "departments": {
+    "count": 25,
+    "totalMSMEs": 1377931
+  },
+  "provinces": {
+    "count": 196,
+    "totalMSMEs": 1377931
+  },
+  "districts": {
+    "count": 1873,
+    "totalMSMEs": 1376495
+  }
+}
